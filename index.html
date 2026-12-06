@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0e14">
+  <meta name="description" content="AnatoFit 30. One bar, two dumbbells, and a stronger you. A private, local-first workout companion.">
+  <title>AnatoFit 30 | Your daily dose of strong</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4" async></script>
+  <style>
+    :root{color-scheme:dark;--bg:#0b0e14;--surface:#151a24;--surface-2:#10151d;--line:#252c37;--text:#f1f3f5;--muted:#9099a9;--dim:#657080;--lime:#c4f479;--green:#4ade9a;--cyan:#6bdfef;--amber:#e6b879;--red:#f28d8d;--radius:14px;font-family:Inter,"Segoe UI",Arial,sans-serif;font-synthesis:none}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}body{margin:0;background:var(--bg);color:var(--text);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}button{cursor:pointer;color:inherit;border:0;background:none;min-height:48px}button:disabled{cursor:not-allowed;opacity:.45}button,a,input,select,summary{outline-offset:5px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--lime)}a{color:inherit;text-decoration:none}input,select{color:var(--text);background:#0e131b;border:1px solid var(--line);border-radius:8px;min-height:48px;padding:10px 12px}input[type=number]{appearance:textfield;-moz-appearance:textfield}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}h1,h2,h3,h4,p{margin:0}svg{display:block;flex-shrink:0}button svg{pointer-events:none}[hidden]{display:none!important}.icon{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}.small-icon{width:16px;height:16px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.muted{color:var(--muted)}.green{color:var(--green)}.lime{color:var(--lime)}.amber{color:var(--amber)}.cyan{color:var(--cyan)}.flex{display:flex}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-2{gap:8px}.gap-3{gap:12px}.w-full{width:100%}.text-left{text-align:left}.eyebrow{font-size:10px;letter-spacing:1.8px;text-transform:uppercase;font-weight:700}.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;flex-shrink:0}.divider{height:1px;background:var(--line);margin:22px 0}.icon-button{display:inline-flex;justify-content:center;align-items:center;width:48px;height:48px;border-radius:10px;color:var(--muted);transition:background .2s,color .2s}.icon-button:hover{background:#1c232e;color:var(--text)}.text-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;color:var(--muted);font-size:12px;font-weight:600;padding:0 10px;transition:color .2s}.text-button:hover{color:var(--text)}.primary-button{display:flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:14px 22px;border-radius:9px;background:var(--lime);color:#182016;font-weight:750;font-size:14px;letter-spacing:.1px;transition:background .2s,transform .2s,box-shadow .2s}.primary-button:hover{background:#d0ff8a;box-shadow:0 5px 25px #c4f47912;transform:translateY(-1px)}.primary-button:active{transform:scale(.985)}.secondary-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 16px;background:#1a212c;border:1px solid #303846;border-radius:9px;font-size:13px;font-weight:600;transition:background .2s}.secondary-button:hover{background:#252e3b}.danger-button{color:var(--red)}.badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;line-height:1.3;font-weight:600;padding:6px 9px;border-radius:5px;white-space:nowrap}.badge-green{color:var(--lime);background:#c4f4790b;border:1px solid #c4f47920}.badge-amber{color:var(--amber);background:#e6b8790b;border:1px solid #e6b87924}.badge-red{color:var(--red);background:#f28d8d0c;border:1px solid #f28d8d25}
+    .app-header{height:86px;border-bottom:1px solid #202630;background:#0d1017}.header-inner{max-width:1376px;height:100%;margin:auto;padding:0 48px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-size:24px;font-weight:760;letter-spacing:-1px;min-height:48px}.brand-mark{width:33px;height:35px;color:var(--lime)}.brand-number{color:var(--lime);font-weight:450;letter-spacing:-1.4px;margin-left:-6px}.main-nav{display:flex;align-self:stretch;gap:30px}.nav-button{position:relative;display:flex;align-items:center;gap:9px;padding:0 2px;color:var(--muted);font-size:12px;font-weight:600;white-space:nowrap;transition:color .2s}.nav-button:hover{color:#dde4eb}.nav-button.active{color:var(--lime)}.nav-button.active:after{content:"";position:absolute;bottom:-1px;height:2px;left:0;right:0;background:var(--lime)}.nav-button .icon{width:17px;height:17px}.header-end{display:flex;align-items:center;gap:22px}.local-indicator{display:flex;align-items:center;gap:7px;font-size:10px;letter-spacing:.4px;color:var(--muted)}.local-indicator .dot{color:var(--green);width:5px;height:5px}.settings-button{border:1px solid var(--line);width:40px;min-height:40px;height:40px;border-radius:50%}.main-shell{max-width:1264px;padding:38px 32px 60px;margin:auto;min-height:calc(100vh - 160px)}.page-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:31px}.page-heading .eyebrow{color:var(--lime);font-size:9px;letter-spacing:1.7px;margin-bottom:9px;display:flex;align-items:center;gap:7px}.page-heading h1{font-size:40px;line-height:1.2;letter-spacing:-1.5px;font-weight:700}.page-heading p{color:var(--muted);font-size:13px;margin-top:10px}.date-label{display:flex;align-items:center;gap:9px;color:#a0a8b5;font-size:11px;letter-spacing:.8px;padding-top:14px}.date-label .icon{width:16px;height:16px}.workout-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:0 32px;align-items:start}.workout-overview{grid-column:1;grid-row:1}.day-tabs{display:flex;gap:5px;border-bottom:1px solid var(--line);padding-bottom:0;overflow-x:auto;scrollbar-width:none}.day-tabs::-webkit-scrollbar{display:none}.day-tab{flex:1;min-width:105px;padding:13px 15px 16px;text-align:left;position:relative;border-radius:8px 8px 0 0;transition:background .2s}.day-tab:hover{background:#151a23}.day-tab.active{background:linear-gradient(180deg,#c4f47908,#c4f47902)}.day-tab:after{content:"";height:2px;position:absolute;left:0;right:0;bottom:-1px;background:transparent}.day-tab.active:after{background:var(--lime)}.day-tab .day-label{font-size:9px;font-weight:650;letter-spacing:1.5px;display:flex;align-items:center;gap:7px;color:var(--dim);text-transform:uppercase;margin-bottom:4px}.day-tab .day-title{font-size:12px;font-weight:600;color:#a1a9b6;white-space:nowrap;display:block;max-width:190px;overflow:hidden;text-overflow:ellipsis}.day-tab.active .day-label,.day-tab.active .day-title{color:var(--lime)}.day-tab .dot{width:4px;height:4px}.overview-body{padding:28px 0 0}.workout-title-row{display:flex;justify-content:space-between;align-items:center;gap:15px}.workout-title-row h2{font-size:27px;letter-spacing:-.8px;font-weight:650;line-height:1.25}.duration-badge{display:inline-flex;align-items:center;gap:6px;background:#171e25;color:#c8d0d9;border:1px solid #28313b;border-radius:6px;padding:6px 9px;font-size:11px;font-weight:550;white-space:nowrap}.duration-badge .icon{color:var(--lime);width:14px;height:14px}.workout-description{margin-top:8px;color:var(--muted);font-size:12px}.equipment-line{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:16px;margin-bottom:23px;color:#a7afbc;font-size:10px}.equipment-line .icon{width:15px;height:15px;color:var(--dim)}.equipment-separator{color:#4d5868;margin:0 5px}.start-button{width:100%;justify-content:space-between}.start-button .button-copy{display:flex;align-items:center;gap:11px;margin:auto}.start-button>.icon:last-child{width:18px}.start-note{text-align:center;color:var(--dim);font-size:10px;letter-spacing:.1px;margin-top:10px}.start-note .dot{width:3px;height:3px;vertical-align:middle;margin:0 6px}.plan-warning{display:flex;align-items:flex-start;gap:9px;border-left:2px solid var(--amber);background:#e6b87906;padding:12px 14px;font-size:12px;color:var(--amber);margin:15px 0;line-height:1.6}.plan-warning .icon{margin-top:2px;width:17px;height:17px}.mobile-focus{display:none}.exercise-section{grid-column:1;grid-row:2;padding-top:31px}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.section-heading h2{font-size:15px;font-weight:600;letter-spacing:-.2px}.section-heading .eyebrow{font-size:9px;letter-spacing:1.1px;color:var(--dim);font-weight:500}.exercise-list{display:grid;gap:12px}.exercise-card{background:var(--surface);border:1px solid #282e39;border-radius:var(--radius);padding:20px 20px 15px;transition:border-color .25s,background .25s;animation:riseIn .4s both;animation-delay:calc(var(--index,0)*45ms)}.exercise-card:hover{border-color:#3a4351}.exercise-card.is-complete{border-color:#4ade9a45;background:#121d20}.exercise-card.is-unavailable{border-color:#e6b87945}.exercise-top{display:flex;align-items:flex-start;gap:13px}.exercise-number{width:33px;height:35px;display:flex;align-items:center;justify-content:center;border-radius:7px;background:#202733;color:#8490a0;font-size:12px;font-weight:600;flex-shrink:0;margin-top:1px}.is-complete .exercise-number{background:#4ade9a13;color:var(--green)}.exercise-title{flex:1;min-width:0}.exercise-title h3{font-size:15px;line-height:1.4;font-weight:600;letter-spacing:-.2px}.muscle-tag{font-size:9px;color:var(--amber);letter-spacing:.25px;display:flex;align-items:center;gap:5px;margin-top:4px}.muscle-tag .dot{width:4px;height:4px}.swap-button{font-size:10px;display:flex;align-items:center;justify-content:center;gap:5px;color:var(--muted);margin-top:-7px;margin-right:-7px;padding:0 9px;border-radius:7px}.swap-button .icon{width:14px;height:14px}.swap-button:hover{background:#222a36;color:var(--text)}.exercise-prescription{display:flex;align-items:center;flex-wrap:wrap;gap:7px 13px;color:#b8c0cd;font-size:11px;margin:15px 0 2px}.exercise-prescription strong{font-weight:550;color:#e2e5eb}.exercise-prescription .meta-divider{height:11px;width:1px;background:#39414e}.exercise-prescription .rest-label{margin-left:auto;display:flex;gap:5px;align-items:center;color:#8995a5;font-size:10px}.exercise-prescription .icon{width:13px;height:13px}.exercise-cues{margin:4px 0 10px}.exercise-cues summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;gap:6px;color:#9ca7b8;font-size:10px}.exercise-cues summary::-webkit-details-marker{display:none}.exercise-cues summary .icon{width:12px;height:12px;transition:transform .2s}.exercise-cues[open] summary .icon{transform:rotate(90deg)}.cue-list{padding:0 0 0 14px;margin:-2px 0 13px;display:grid;gap:5px;font-size:11px;line-height:1.6;color:#a3adbd}.cue-list li::marker{color:#596575}.set-track{border-top:1px solid #2a313d;padding-top:12px;display:flex;gap:8px;align-items:center}.set-cell{display:flex;align-items:center;flex:1;min-width:0;border:1px solid #303846;border-radius:7px;background:#111720;overflow:hidden;transition:border-color .2s,background .2s}.set-cell.checked{border-color:#4ade9a60;background:#4ade9a0b}.set-toggle{min-height:46px;display:flex;align-items:center;justify-content:center;gap:7px;flex:1;padding:0 7px;color:#a4afbe;font-size:10px;white-space:nowrap}.set-cell.checked .set-toggle{color:var(--green)}.set-box{width:14px;height:14px;border:1px solid #536071;border-radius:4px;display:flex;align-items:center;justify-content:center}.set-box .icon{width:11px;height:11px;stroke-width:3}.checked .set-box{color:#0d2117;background:var(--green);border-color:var(--green);animation:checkPop .2s ease}.rep-input{padding:0 3px;width:38px;min-height:46px;border:0;border-left:1px solid #2c3541;border-radius:0;background:transparent;text-align:center;font-size:12px;color:#d4dce6}.rep-input:disabled{opacity:.45}.rep-input:focus{outline-offset:-3px}.rep-unit{font-size:8px;color:var(--dim);padding-right:7px}.set-hint{font-size:9px;color:var(--dim);margin-top:8px;display:flex;justify-content:space-between;gap:8px}.progression-note{display:flex;align-items:center;gap:7px;font-size:10px;line-height:1.5;color:var(--lime);margin:11px 0 3px}.progression-note .icon{width:14px;height:14px}.workout-bottom-note{display:flex;align-items:flex-start;gap:9px;color:var(--dim);font-size:11px;line-height:1.7;margin-top:22px;padding:0 3px}.workout-bottom-note .icon{width:16px;height:16px;margin-top:2px}.finish-footer{margin-top:20px}
+    .focus-panel{grid-column:2;grid-row:1 / span 2;margin-top:0;position:sticky;top:24px;padding:22px 22px 18px;border:1px solid #242c36;border-radius:var(--radius);background:#11161e;overflow:hidden}.focus-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.focus-panel-heading h2{font-size:14px;font-weight:600;letter-spacing:-.2px}.focus-count{font-size:9px;color:var(--dim);white-space:nowrap}.focus-description{font-size:10px;color:var(--muted);margin-top:6px}.anatomy-stage{position:relative;height:289px;margin:17px -8px 0;display:flex;align-items:center;justify-content:center;gap:6px;overflow:hidden;background-image:linear-gradient(#93a5b304 1px,transparent 1px),linear-gradient(90deg,#93a5b304 1px,transparent 1px);background-size:23px 23px;mask-image:linear-gradient(transparent,#000 9%,#000 92%,transparent)}.anatomy-figure{height:100%;width:50%;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center}.anatomy-figure svg{height:254px;max-width:100%;overflow:visible}.figure-label{font-size:8px;letter-spacing:2px;color:#667281;margin-bottom:8px}.muscle{transition:fill .5s,stroke .5s}.muscle.focus{animation:muscleBreathe 5s ease-in-out infinite}.anatomy-legend{display:flex;justify-content:center;gap:14px;color:var(--dim);font-size:8px;margin:7px 0 18px}.anatomy-legend>span{display:flex;gap:5px;align-items:center}.anatomy-legend .dot{width:4px;height:4px}.focus-list{border-top:1px solid #252d38;padding-top:11px;display:grid;gap:0}.focus-region{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:33px;text-align:left;padding:4px 0;font-size:10px;color:#b5bfcd}.focus-region span:first-child{display:flex;align-items:center;gap:8px}.focus-region .dot{color:var(--amber);width:4px;height:4px}.focus-region .region-number{color:#657183;font-size:9px}.focus-region:hover{color:var(--amber)}.anatomy-link{display:flex;align-items:center;justify-content:space-between;width:100%;border-top:1px solid #252d38;margin-top:12px;padding:13px 0 0;color:var(--lime);font-size:10px;font-weight:600;min-height:47px}.anatomy-link .icon{width:15px;height:15px}.setup-section{grid-column:2;grid-row:3;margin-top:20px;padding:0 5px}.setup-section h3{font-size:11px;font-weight:550;color:#c4ccd6}.setup-section .text-button{font-size:10px;min-height:36px;padding-right:0}.setup-list{display:flex;gap:15px;align-items:center;flex-wrap:wrap;font-size:10px;color:var(--muted);padding:4px 0 14px}.setup-list span{display:flex;gap:6px;align-items:center}.setup-list .icon{width:15px;height:15px;color:#6b7a8b}.setup-note{color:var(--dim);font-size:10px;line-height:1.8;border-top:1px solid #202833;padding-top:13px}.app-footer{max-width:1200px;margin:0 auto;padding:21px 0 25px;border-top:1px solid #1d2430;display:flex;align-items:center;justify-content:space-between;color:#596575;font-size:10px;letter-spacing:.2px}.footer-wordmark{font-weight:650;color:#788596}.footer-wordmark span{color:#9dbb77}.footer-right{display:flex;gap:16px;align-items:center}.footer-right button{min-height:30px;font-size:10px;color:#778393;padding:0}.footer-right button:hover{color:var(--lime)}
+    .session-hud{position:sticky;top:0;z-index:30;background:#101b23f5;backdrop-filter:blur(16px);border-bottom:1px solid #6bdfef35;box-shadow:0 5px 25px #0003}.hud-inner{max-width:1200px;margin:auto;display:flex;align-items:center;gap:24px;min-height:77px;padding:8px 0}.hud-session{display:flex;align-items:center;gap:13px}.timer-ring{width:38px;height:38px;position:relative}.timer-ring svg{transform:rotate(-90deg);width:38px;height:38px}.timer-ring .icon{position:absolute;top:10px;left:10px;width:18px;height:18px;transform:none;color:var(--cyan)}.timer-ring circle{fill:none;stroke-width:2}.timer-ring .ring-base{stroke:#2b3d47}.timer-ring .ring-progress{stroke:var(--cyan);stroke-linecap:round;transition:stroke-dashoffset .5s linear}.hud-label{font-size:8px;letter-spacing:1.4px;color:#809eaa;font-weight:600}.hud-time{font-size:25px;font-weight:650;line-height:1.2;color:var(--cyan);font-variant-numeric:tabular-nums;letter-spacing:-.8px}.hud-rest{display:flex;align-items:center;gap:12px;margin-left:auto;border-left:1px solid #34424d;padding-left:24px}.rest-display{width:57px}.rest-time{font-size:21px;color:var(--cyan);font-variant-numeric:tabular-nums;letter-spacing:-.6px;line-height:1.35}.rest-quick{display:flex;gap:5px}.rest-quick button{min-width:45px;min-height:43px;border:1px solid #344650;border-radius:7px;color:#99c6d0;font-size:11px}.rest-quick button:hover{background:#6bdfef14}.hud-progress{font-size:11px;color:#9bb0ba;min-width:70px}.hud-progress strong{color:#deebed}.hud-end{display:flex;gap:5px;align-items:center}.hud-end .icon-button{width:42px;min-height:44px;height:44px;color:#a6c4cd}.hud-finish{font-size:11px;color:var(--text);padding:0 12px;min-height:43px;border-radius:7px;border:1px solid #3c4b54}.rest-progress{position:absolute;bottom:0;left:0;right:0;height:2px;overflow:hidden}.rest-progress span{display:block;background:var(--cyan);height:100%;transform-origin:left;transition:transform .25s linear;width:100%;transform:scaleX(0)}body.in-session .focus-panel{top:100px}
+    .split-top{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:23px 0 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:27px}.split-top h2{font-size:16px;font-weight:600}.split-top p{font-size:12px;color:var(--muted);margin-top:5px}.frequency-buttons{display:flex;gap:8px}.frequency-button{min-width:66px;min-height:60px;padding:9px 15px;border:1px solid #2c3542;border-radius:9px;font-size:18px;font-weight:600;line-height:1.3;background:#121821}.frequency-button span{display:block;color:var(--dim);font-size:9px;font-weight:400;letter-spacing:.5px}.frequency-button.selected{color:var(--lime);border-color:#c4f47988;background:#c4f47908}.frequency-button.selected span{color:#a0ba82}.split-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}.split-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:21px}.split-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.split-card-top .eyebrow{color:var(--lime);font-size:9px}.day-name-input{width:100%;font-size:19px;font-weight:600;letter-spacing:-.4px;border:0;border-bottom:1px solid #35404e;border-radius:0;background:none;padding:6px 0;min-height:48px}.schedule-control{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:10px;color:var(--muted)}.schedule-control select{font-size:11px;min-height:48px;width:130px;padding:8px 10px}.split-groups{margin-top:18px;display:grid;gap:0}.split-group{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #242c38;font-size:12px;color:#b7c1cf;min-height:48px;gap:7px}.split-group .icon-button{width:37px;height:48px;color:#647284}.split-group .icon-button:hover{color:var(--red)}.split-group .icon{width:14px;height:14px}.split-card .add-group-button{width:100%;margin-top:16px;font-size:11px;min-height:46px;border-style:dashed;background:none}.split-card-footer{display:flex;justify-content:space-between;gap:5px;font-size:9px;color:var(--dim);margin-top:14px}.plan-coverage{margin-top:32px;border-top:1px solid var(--line);padding-top:23px}.plan-coverage-head{display:flex;justify-content:space-between;gap:20px;align-items:center}.plan-coverage h3{font-size:14px;font-weight:550}.plan-coverage p{font-size:11px;color:var(--muted);margin-top:7px;max-width:850px;line-height:1.8}.coverage-track{height:4px;background:#27303c;border-radius:5px;overflow:hidden;margin-top:14px}.coverage-track span{display:block;height:100%;background:var(--lime);transition:width .5s}.group-picker{display:grid;gap:7px}.group-option{display:flex;align-items:center;gap:13px;padding:12px 14px;border:1px solid var(--line);border-radius:9px;min-height:64px;text-align:left;transition:border-color .2s,background .2s}.group-option:hover{border-color:#546270;background:#1d2631}.group-option.selected{border-color:#c4f47940;background:#c4f47906}.group-option strong{font-size:13px;font-weight:600}.group-option small{display:block;font-size:10px;color:var(--muted);margin-top:3px}.group-option .set-box{margin-left:auto;flex-shrink:0}.group-option.selected .set-box{border-color:var(--lime);background:var(--lime);color:#14200e}.group-option>.icon{width:19px;height:19px;color:var(--lime)}.sheet-estimate{display:flex;align-items:center;justify-content:space-between;padding:13px 0 18px;font-size:12px;color:var(--muted);position:sticky;top:-1px;background:#151b25;z-index:2}
+    .progress-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;border-bottom:1px solid var(--line);padding-bottom:17px}.week-control{display:flex;align-items:center;gap:10px;font-size:12px}.week-control .icon-button{width:38px}.week-control .week-title{min-width:160px;text-align:center}.progress-stats{display:grid;grid-template-columns:repeat(3,1fr);margin:25px 0 29px;padding:3px 0 24px;border-bottom:1px solid var(--line)}.progress-stat{padding-left:25px;border-left:1px solid var(--line)}.progress-stat:first-child{border:0;padding-left:0}.progress-stat-label{font-size:10px;color:var(--muted);display:flex;align-items:center;gap:6px}.progress-stat-label .icon{width:14px;height:14px}.progress-stat-value{font-size:37px;font-weight:650;letter-spacing:-1.2px;line-height:1.4;margin-top:5px}.progress-stat-value small{font-size:17px;color:var(--dim);font-weight:400;letter-spacing:0}.progress-stat-note{font-size:10px;color:var(--dim);margin-top:2px}.week-calendar{display:flex;justify-content:space-between;gap:9px;padding:0 12px 28px;border-bottom:1px solid var(--line);margin-bottom:30px}.calendar-day{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;flex:1;color:var(--dim);font-size:9px;letter-spacing:.4px}.calendar-circle{width:37px;height:37px;display:flex;align-items:center;justify-content:center;border:1px solid #29323f;border-radius:50%;font-size:11px;color:#9eabba}.calendar-circle.planned{border-style:dashed;border-color:#61715c}.calendar-circle.today{border:1px solid var(--lime);color:var(--lime)}.calendar-circle.completed{color:#0f2618;background:var(--green);border-color:var(--green)}.calendar-circle.partial{color:var(--amber);border-color:var(--amber);background:#e6b8790c}.calendar-circle .icon{width:17px;height:17px}.anatomy-progress-layout{display:grid;grid-template-columns:350px minmax(0,1fr);gap:46px;align-items:start}.progress-anatomy{background:#10161e;border:1px solid #222d36;border-radius:14px;padding:24px}.progress-anatomy .anatomy-stage{height:350px}.progress-anatomy .anatomy-figure svg{height:315px}.progress-anatomy h2{font-size:17px;font-weight:600}.coverage-detail{font-size:12px;color:var(--muted);margin-top:7px}.coverage-detail strong{color:var(--green)}.anatomy-note{color:var(--dim);font-size:10px;line-height:1.7;text-align:center;margin-top:13px}.region-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 25px}.region-group-title{font-size:10px;letter-spacing:.8px;font-weight:650;color:#d0d8e1;margin-bottom:5px;text-transform:uppercase}.region-progress-row{min-height:36px;width:100%;display:flex;align-items:center;gap:8px;text-align:left;font-size:11px;color:#828fa1;padding:4px 0}.region-progress-row .region-check{width:13px;height:13px;border:1px solid #344251;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center}.region-progress-row.trained{color:#b7d7c7}.region-progress-row.trained .region-check{background:#4ade9a19;border-color:#4ade9a77;color:var(--green)}.region-check .icon{width:9px;height:9px;stroke-width:2.5}.region-progress-row:hover{color:var(--text)}.history-section{margin-top:37px}.history-row{width:100%;min-height:80px;display:flex;align-items:center;gap:16px;border-top:1px solid var(--line);text-align:left;padding:15px 0}.history-icon{width:42px;height:42px;border-radius:10px;background:#4ade9a0b;color:var(--green);display:flex;align-items:center;justify-content:center}.history-info{flex:1}.history-info strong{font-size:13px;font-weight:550}.history-info small{display:block;color:var(--dim);font-size:10px;margin-top:4px}.history-time{font-size:12px;color:#bbc5d1}.history-row>.icon{width:17px;color:var(--dim)}.empty-state{padding:30px 0 26px;text-align:center;border-top:1px solid var(--line)}.empty-state>.icon{margin:0 auto 12px;width:27px;height:27px;color:var(--lime)}.empty-state h3{font-size:17px;font-weight:550;letter-spacing:-.3px}.empty-state p{font-size:12px;color:var(--muted);margin:7px 0 17px}.empty-state .secondary-button{font-size:11px}.progress-mode{display:flex;gap:6px;margin-top:15px}.progress-mode button{min-height:37px;font-size:10px;flex:1;border:1px solid var(--line);border-radius:6px;color:var(--muted)}.progress-mode button.active{color:var(--green);border-color:#4ade9a45;background:#4ade9a08}
+    dialog{color:var(--text);background:#151b25;padding:0;border:1px solid #35404d;border-radius:19px;width:min(540px,calc(100% - 30px));max-height:88dvh;box-shadow:0 30px 120px #0009;overflow:hidden}dialog::backdrop{background:#04070cb8;backdrop-filter:blur(7px)}dialog[open]{animation:sheetIn .25s cubic-bezier(.16,1,.3,1)}.sheet-header{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;padding:25px 25px 13px}.sheet-header h2{font-size:23px;letter-spacing:-.6px;font-weight:650;line-height:1.3}.sheet-header .eyebrow{font-size:8px;letter-spacing:1.4px;color:var(--lime);margin-bottom:7px}.sheet-header .icon-button{margin:-10px -12px 0 0;flex-shrink:0}.sheet-content{padding:0 25px 25px;overflow-y:auto;max-height:calc(88dvh - 105px);overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#384654 transparent}.sheet-description{font-size:12px;line-height:1.8;color:var(--muted);margin:0 0 20px}.swap-options{display:grid;gap:10px}.swap-option{display:block;width:100%;text-align:left;border:1px solid #333e4c;border-radius:10px;background:#111721;padding:17px;transition:border-color .2s,transform .2s}.swap-option:hover{border-color:#c4f47988;transform:translateY(-1px)}.swap-option-top{display:flex;align-items:center;justify-content:space-between;gap:15px}.swap-option strong{font-weight:550;font-size:14px}.swap-option .icon{width:17px;height:17px;color:var(--lime)}.swap-option small{display:block;color:var(--muted);font-size:10px;line-height:1.6;margin-top:6px}.swap-option .muscle-tag{font-size:9px;margin-top:10px}.swap-cues{margin:12px 0 0;padding-left:13px;color:#8c9aad;font-size:10px;line-height:1.6}.sheet-bottom-link{margin-top:15px;display:flex;justify-content:center}.sheet-bottom-link .text-button{color:var(--lime);font-size:11px}.setting-row{min-height:73px;display:flex;align-items:center;gap:13px;border-bottom:1px solid var(--line);padding:12px 0;cursor:pointer}.setting-row>.icon{color:#91a1b4;width:22px;height:22px}.setting-copy{flex:1}.setting-copy strong{display:block;font-size:13px;font-weight:550}.setting-copy small{display:block;font-size:10px;color:var(--muted);margin-top:3px}.switch{position:relative;width:39px;height:23px;display:inline-block;flex-shrink:0}.switch input{position:absolute;inset:-13px -5px;width:49px;height:49px;min-height:0;opacity:0;margin:0;cursor:pointer;z-index:2}.switch-visual{display:block;position:absolute;inset:0;background:#303c4a;border-radius:20px;transition:background .2s}.switch-visual:after{content:"";position:absolute;left:3px;top:3px;width:17px;height:17px;border-radius:50%;background:#8a97a6;transition:transform .2s,background .2s}.switch input:checked+.switch-visual{background:#c4f479}.switch input:checked+.switch-visual:after{transform:translateX(16px);background:#15210d}.switch input:focus-visible+.switch-visual{outline:2px solid white;outline-offset:5px}.settings-subhead{font-size:9px;letter-spacing:1.4px;color:var(--dim);text-transform:uppercase;font-weight:600;margin:24px 0 4px}.data-actions{display:flex;gap:9px;margin-top:15px}.data-actions button{flex:1;font-size:11px}.privacy-note{display:flex;gap:9px;color:var(--dim);font-size:10px;line-height:1.8;margin-top:20px}.privacy-note .icon{width:15px;height:15px;margin-top:2px}.confirm-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}.confirm-actions button{flex:1;min-width:140px}.finish-summary{display:flex;gap:0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:15px 0}.finish-summary>div{flex:1;text-align:center;border-left:1px solid var(--line)}.finish-summary>div:first-child{border:0}.finish-summary strong{font-size:28px;letter-spacing:-.6px;font-weight:600;color:var(--lime)}.finish-summary small{display:block;color:var(--muted);font-size:9px;margin-top:3px}.success-mark{width:68px;height:68px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#4ade9a10;border:1px solid #4ade9a40;color:var(--green);margin:5px auto 22px;animation:checkPop .4s cubic-bezier(.2,1.5,.5,1)}.success-mark .icon{width:33px;height:33px;stroke-width:1.7}.completion-copy{text-align:center}.completion-copy h3{font-size:26px;letter-spacing:-.7px;font-weight:600}.completion-copy p{font-size:12px;color:var(--muted);margin-top:8px}.history-detail-exercise{padding:15px 0;border-top:1px solid var(--line)}.history-detail-exercise strong{font-size:12px;font-weight:550}.history-detail-exercise p{font-size:11px;color:var(--muted);line-height:1.7;margin-top:5px}.info-block h3{font-size:14px;font-weight:600;margin-top:20px}.info-block p,.info-block li{font-size:12px;color:var(--muted);line-height:1.8;margin-top:7px}.info-block ul{padding-left:18px}.info-block a{color:var(--lime);text-decoration:underline;text-underline-offset:3px}.storage-warning{padding:10px 25px;background:#3a2d1d;color:var(--amber);font-size:12px;text-align:center}.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);padding:14px 19px;display:flex;align-items:center;gap:10px;color:#dfe9df;background:#202a28;border:1px solid #4ade9a35;box-shadow:0 8px 45px #0005;border-radius:10px;max-width:calc(100% - 30px);width:max-content;font-size:12px;z-index:110;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}.toast .icon{color:var(--green);width:17px;height:17px}.view-enter{animation:riseIn .35s both}.session-paused .hud-time{color:var(--muted)}.session-paused .ring-progress{stroke:var(--muted)!important}.mobile-bottom-spacer{display:none}
+    button{min-height:48px!important}.settings-button{width:48px;height:48px}.rep-input{min-height:48px}.quiet-render .exercise-card{animation:none}.focus-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}.focus-region{min-height:48px;font-size:10px;line-height:1.6}.focus-region .region-number{display:none}.focus-region span:first-child{gap:7px}.sheet-content .focus-list{column-gap:18px}.sheet-content .focus-region{font-size:11px}.focus-region .dot{flex-shrink:0}
+    @keyframes riseIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@keyframes sheetIn{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}@keyframes checkPop{0%{transform:scale(.8)}70%{transform:scale(1.08)}100%{transform:scale(1)}}@keyframes muscleBreathe{0%,100%{fill-opacity:.73}50%{fill-opacity:.95}}
+    @media(min-width:1400px){.main-shell{padding-top:44px}.page-heading{margin-bottom:36px}.workout-layout{grid-template-columns:minmax(0,1fr) 350px;gap:0 38px}.focus-panel{padding:25px}.anatomy-stage{height:310px}.anatomy-figure svg{height:273px}}
+    @media(max-width:1100px){.header-inner{padding:0 28px;gap:18px}.main-nav{gap:20px}.local-indicator{display:none}.header-end{gap:0}.main-shell{padding-left:28px;padding-right:28px}.workout-layout{grid-template-columns:minmax(0,1fr) 290px;gap:0 23px}.focus-panel{padding:20px 17px}.focus-panel-heading h2{font-size:13px}.focus-region{font-size:9px}.app-footer{margin:0 28px}.hud-inner{padding:9px 28px;gap:15px}.split-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.anatomy-progress-layout{grid-template-columns:300px minmax(0,1fr);gap:28px}.progress-anatomy{padding:20px}.set-toggle{gap:5px;padding:0 5px}.rep-input{width:30px}.rep-unit{display:none}.exercise-card{padding:17px}.workout-title-row h2{font-size:25px}}
+    @media(max-width:800px){.brand{font-size:23px}.main-nav{gap:17px}.nav-button{font-size:11px}.nav-button .icon{display:none}.header-inner{padding:0 24px}.main-shell{padding:30px 22px 45px}.workout-layout{grid-template-columns:minmax(0,1fr) 255px;gap:0 21px}.focus-panel{padding:18px 14px}.focus-panel-heading h2{font-size:12px}.focus-count{font-size:8px}.focus-description{font-size:9px}.anatomy-stage{height:255px}.anatomy-figure svg{height:224px}.focus-region{font-size:9px}.focus-region .region-number{display:none}.workout-title-row{align-items:flex-start}.workout-title-row h2{font-size:23px}.duration-badge{padding:5px 7px;font-size:9px;margin-top:3px}.exercise-title h3{font-size:14px}.exercise-number{width:29px;height:31px}.exercise-top{gap:9px}.exercise-prescription{gap:7px;font-size:10px}.exercise-prescription .rest-label{font-size:9px}.set-track{gap:5px}.set-toggle{font-size:9px;gap:4px;padding:0 3px}.set-box{width:12px;height:12px}.rep-input{width:27px;font-size:11px}.exercise-card{padding:16px 13px}.day-tab{padding:12px 9px;min-width:90px}.day-tab .day-title{font-size:10px}.day-tab .day-label{font-size:8px}.equipment-line{font-size:9px;gap:5px}.equipment-separator{margin:0 2px}.start-note{font-size:9px}.hud-progress{display:none}.hud-inner{gap:10px}.hud-rest{gap:9px;padding-left:16px}.anatomy-progress-layout{grid-template-columns:260px minmax(0,1fr);gap:24px}.region-groups{gap:16px}.region-progress-row{font-size:10px}.page-heading h1{font-size:36px}.page-heading p{font-size:12px}}
+    @media(max-width:680px){button{min-height:48px}.app-header{height:72px}.header-inner{padding:0 20px;gap:12px}.brand{font-size:25px}.brand-mark{width:29px;height:33px}.settings-button{width:44px;height:44px;min-height:44px}.header-end{gap:13px}.local-indicator{display:flex;font-size:9px}.local-indicator span:last-child{display:none}.main-nav{position:fixed;bottom:0;left:0;right:0;height:calc(65px + env(safe-area-inset-bottom));padding:0 15px env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,1fr);background:#10151ef7;backdrop-filter:blur(18px);z-index:45;gap:0;border-top:1px solid #2a313d}.nav-button{display:flex;flex-direction:column;justify-content:center;gap:5px;font-size:9px;letter-spacing:.1px;padding:8px 5px}.nav-button .icon{display:block;width:20px;height:20px}.nav-button.active:after{bottom:auto;top:-1px;height:2px;left:30%;right:30%}.nav-desktop{display:none}.nav-mobile{display:inline!important}.main-shell{padding:27px 20px 35px;min-height:calc(100vh - 170px)}.page-heading{margin-bottom:25px;align-items:flex-start}.page-heading .eyebrow{font-size:8px;letter-spacing:1.4px;margin-bottom:8px}.page-heading h1{font-size:33px;letter-spacing:-1.2px}.page-heading p{font-size:11px;margin-top:8px;line-height:1.7;max-width:300px}.date-label{display:none}.workout-layout{display:block}.day-tabs{gap:2px}.day-tab{padding:12px 10px 14px;min-width:93px}.day-tab .day-label{font-size:8px;letter-spacing:1.2px}.day-tab .day-title{font-size:11px;max-width:122px}.overview-body{padding-top:24px}.workout-title-row{align-items:center}.workout-title-row h2{font-size:25px;letter-spacing:-.7px}.duration-badge{font-size:10px;padding:6px 8px;margin-top:0}.workout-description{font-size:11px;margin-top:7px}.equipment-line{font-size:9px;margin-top:15px;margin-bottom:20px;gap:5px}.equipment-line .icon{width:14px}.start-button{min-height:57px;font-size:13px}.start-note{font-size:9px;margin-top:9px}.mobile-focus{display:flex;align-items:center;gap:13px;width:100%;padding:16px 0 13px;margin-top:18px;text-align:left;border-top:1px solid #252d38;border-bottom:1px solid #252d38}.mobile-focus-icon{width:38px;height:57px;display:flex;align-items:center;justify-content:center;color:var(--amber);flex-shrink:0}.mobile-focus-icon .icon{width:31px;height:46px;stroke-width:1.2}.mobile-focus-copy{flex:1;min-width:0}.mobile-focus-copy strong{display:block;font-size:11px;font-weight:550;color:#d3dbe5}.mobile-focus-copy small{display:block;font-size:9px;line-height:1.7;color:#929fb1;margin-top:4px}.mobile-focus>.icon{width:15px;height:15px;color:var(--amber)}.focus-panel,.setup-section{display:none}.exercise-section{padding-top:24px}.section-heading h2{font-size:14px}.section-heading .eyebrow{font-size:8px}.exercise-card{padding:18px 16px 14px;border-radius:12px}.exercise-top{gap:11px}.exercise-number{width:32px;height:34px}.exercise-title h3{font-size:14px}.muscle-tag{font-size:8px;margin-top:5px}.swap-button{font-size:10px;margin-right:-8px}.exercise-prescription{font-size:10px;gap:10px;margin-top:15px}.exercise-prescription .rest-label{font-size:9px}.exercise-cues summary{font-size:10px}.cue-list{font-size:10px}.set-track{gap:7px}.set-toggle{font-size:10px;padding:0 5px;gap:6px;min-height:48px}.set-box{width:13px;height:13px}.rep-input{width:31px;min-height:48px;font-size:11px}.rep-unit{display:none}.set-hint{font-size:8px}.exercise-list{gap:12px}.app-footer{margin:0 20px 84px;align-items:flex-start;padding-top:18px;font-size:9px;gap:15px}.footer-right{gap:12px;font-size:9px}.footer-right>span{display:none}.footer-right button{font-size:9px}.hud-inner{padding:9px 15px;gap:8px;min-height:76px;flex-wrap:wrap}.timer-ring{display:none}.hud-session{gap:5px}.hud-time{font-size:24px}.hud-label{font-size:7px;letter-spacing:1px}.hud-rest{border-left:1px solid #34424d;padding-left:13px;gap:7px;margin-left:auto}.rest-display{width:42px}.rest-time{font-size:20px}.rest-quick{gap:4px}.rest-quick button{min-width:38px;min-height:48px;font-size:10px}.rest-skip{width:30px!important}.hud-end{gap:2px}.hud-end .icon-button{width:34px;min-height:48px}.hud-finish{font-size:10px;min-height:48px;padding:0 9px}.hud-end .icon{width:16px;height:16px}.toast{bottom:calc(82px + env(safe-area-inset-bottom));font-size:11px;padding:12px 15px;max-width:calc(100% - 32px)}.split-top{display:block;padding:20px 0 23px;margin-bottom:22px}.split-top h2{font-size:15px}.split-top p{font-size:11px}.frequency-buttons{margin-top:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.frequency-button{min-width:0;min-height:63px}.split-grid{grid-template-columns:1fr;gap:15px}.split-card{padding:21px}.plan-coverage-head{align-items:flex-start}.plan-coverage h3{font-size:13px}.plan-coverage p{font-size:10px}.progress-toolbar{gap:8px;padding-bottom:13px}.week-control{gap:1px;font-size:11px}.week-control .week-title{min-width:133px}.week-control .icon-button{width:29px}.progress-toolbar>.text-button{font-size:10px;padding:0 0 0 6px}.progress-toolbar>.text-button .icon{width:15px}.progress-stats{margin:22px 0 25px;padding-bottom:22px}.progress-stat{padding-left:17px}.progress-stat-label{font-size:9px;gap:5px}.progress-stat-label .icon{display:none}.progress-stat-value{font-size:31px;margin-top:4px}.progress-stat-value small{font-size:14px}.progress-stat-note{font-size:8px}.week-calendar{padding:0 0 25px;margin-bottom:24px;gap:4px}.calendar-circle{width:33px;height:33px}.calendar-day{font-size:8px;gap:7px}.anatomy-progress-layout{grid-template-columns:1fr;gap:25px}.progress-anatomy{padding:21px 22px}.progress-anatomy .anatomy-stage{height:315px;max-width:340px;margin-left:auto;margin-right:auto}.progress-anatomy .anatomy-figure svg{height:281px}.region-groups{gap:21px 22px}.region-progress-row{font-size:10px;min-height:40px}.region-group-title{font-size:9px}.progress-mode button{min-height:48px}.history-section{margin-top:28px}.history-info strong{font-size:12px}.history-info small{font-size:9px}.history-row{gap:11px}.history-time{font-size:11px}.history-icon{width:36px;height:39px}.history-row>.icon{width:14px}.empty-state h3{font-size:16px}.empty-state p{font-size:11px}dialog{margin:auto 0 0;max-width:none;width:100%;max-height:91dvh;border-radius:21px 21px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom)}.sheet-header{padding:24px 22px 12px}.sheet-header:before{content:"";position:absolute;top:8px;left:calc(50% - 17px);width:34px;height:3px;border-radius:3px;background:#415062}.sheet-header h2{font-size:23px}.sheet-content{padding:0 22px 26px;max-height:calc(91dvh - 110px - env(safe-area-inset-bottom))}.sheet-content .anatomy-stage{height:310px}.sheet-content .anatomy-figure svg{height:275px}.sheet-content .focus-region{font-size:11px;min-height:48px}.sheet-content .focus-count{font-size:10px}.sheet-content .focus-panel-heading h2{font-size:14px}.sheet-content .focus-description{font-size:11px}.sheet-content .anatomy-legend{font-size:9px}.sheet-estimate{font-size:11px}.swap-option{padding:16px}.swap-option strong{font-size:13px}.swap-option small{font-size:10px}.data-actions{flex-wrap:wrap}.privacy-note{font-size:10px}.finish-summary strong{font-size:25px}.confirm-actions button{min-width:120px}.header-inner .local-indicator{display:none}}
+    @media(max-width:360px){.main-shell{padding-left:15px;padding-right:15px}.header-inner{padding:0 15px}.page-heading h1{font-size:30px}.workout-title-row h2{font-size:22px}.equipment-line{font-size:8px}.hud-inner{padding-left:10px;padding-right:10px;gap:5px}.hud-rest{padding-left:8px;gap:5px}.rest-quick button{min-width:34px}.hud-end .icon-button{width:29px}.hud-finish{padding:0 7px}.set-track{gap:5px}.set-toggle{gap:4px;font-size:9px}.rep-input{width:27px}.exercise-card{padding:16px 13px}.day-tab{padding-left:8px;padding-right:8px}.day-tab .day-title{font-size:10px}}
+    .exercise-equipment{display:inline-flex;align-items:center;gap:5px;font-size:10px;color:#94a3b6;white-space:nowrap}.exercise-equipment .icon{width:13px;height:13px;color:#7d8ea2}.settings-button{width:48px;height:48px}.exercise-prescription .rest-label{white-space:nowrap}.workout-title-row h2{min-width:0;overflow-wrap:anywhere}.history-info{min-width:0;overflow-wrap:anywhere}.sheet-header h2{overflow-wrap:anywhere}
+    @media(max-width:680px){.rep-input{font-size:16px;min-width:35px;width:35px;min-height:48px}.schedule-control select{font-size:16px;width:145px}.exercise-equipment{font-size:9px}.exercise-prescription{column-gap:8px}.exercise-prescription .rest-label{margin-left:auto}.settings-button{width:48px;height:48px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="m7 7 10 10M4 8l4-4m8 16 4-4M2 6l4-4m12 20 4-4M3 9l6-6m6 18 6-6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 3v17h17M8 15v-4m5 4V7m5 8V4"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="m9.6 3-.6 2.3-2 .9-2.2-.6-2 3.4 1.7 1.7v2.5L2.8 15l2 3.4 2.3-.6 1.9 1 .6 2.2h4.8l.6-2.3 2-.9 2.2.6 2-3.4-1.7-1.7v-2.5L21.2 9l-2-3.4-2.3.6-1.9-1-.6-2.2z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="14" r="7.5"/><path d="M12 14V9m-3-7h6m-3 0v4m5 1 2-2"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2m-8 3h2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 4 12 8-12 8z" fill="currentColor" stroke-width="0"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M3 7h15l-3-3m3 3-3 3M21 17H6l3-3m-3 3 3 3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-bar" viewBox="0 0 24 24"><path d="M3 5h18M4 3v5m16-5v5M7 5v7m10-7v7m-10 0 5 4 5-4m-5 4v5"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="i-body" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M7 9h10l2 6m-12-6-2 6m4-6v7l-2 6m8-13v7l2 6m-8-6h6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/><path d="m8 11 3 3 5-5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-10m-6 0h6v6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></symbol>
+    <symbol id="i-warning" viewBox="0 0 24 24"><path d="M10.3 4.8 2.7 18a2 2 0 0 0 1.7 3h15.2a2 2 0 0 0 1.7-3L13.7 4.8a2 2 0 0 0-3.4 0zM12 9v5m0 3v.1"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zm13-2a7 7 0 0 1 0 10m3-13a11 11 0 0 1 0 16"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17h2M3 9v6m18-6v6"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 3c1 5-5 7-5 11a5 5 0 0 0 10 0c0-2-1-4-2-5 0 3-2 4-2 4s2-7-1-10z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 3S7 1 4 9c-3 9 5 13 11 8 4-3 5-14 5-14zM4 21 15 10"/></symbol>
+  </defs></svg>
+  <div id="storage-warning" class="storage-warning" hidden>Browser storage is unavailable. Your workout works, but changes will not survive closing this page. Export a backup before leaving.</div>
+  <header class="app-header">
+    <div class="header-inner">
+      <button class="brand" data-action="navigate" data-view="today" aria-label="AnatoFit 30 home">
+        <svg class="brand-mark" viewBox="0 0 36 38" fill="none" aria-hidden="true"><path d="M3 31 15 6h7l-5 11H11l-7 14H3Zm15 0 7-15 9 15h-8l-4-7-3 7h-1Z" fill="currentColor"/><path d="M10 25h9l-3 6H7l3-6Z" fill="currentColor"/></svg>
+        <span>AnatoFit</span><span class="brand-number">30</span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-button active" data-action="navigate" data-view="today" aria-current="page"><svg class="icon"><use href="#i-dumbbell"/></svg><span class="nav-desktop">Today's Workout</span><span class="nav-mobile" style="display:none">Today</span></button>
+        <button class="nav-button" data-action="navigate" data-view="split"><svg class="icon"><use href="#i-grid"/></svg><span class="nav-desktop">Customize Split</span><span class="nav-mobile" style="display:none">Your Split</span></button>
+        <button class="nav-button" data-action="navigate" data-view="progress"><svg class="icon"><use href="#i-chart"/></svg><span class="nav-desktop">Progress &amp; Anatomy</span><span class="nav-mobile" style="display:none">Progress</span></button>
+      </nav>
+      <div class="header-end"><div class="local-indicator"><span class="dot"></span><span>LOCAL &amp; PRIVATE</span></div><button class="icon-button settings-button" data-action="settings" aria-label="Equipment and settings"><svg class="icon"><use href="#i-settings"/></svg></button></div>
+    </div>
+  </header>
+  <div id="session-hud" class="session-hud" hidden></div>
+  <main id="app" class="main-shell"></main>
+  <footer class="app-footer"><span class="footer-wordmark">AnatoFit <span>30</span><span class="muted" style="font-weight:400;margin-left:12px">Less friction. More strength.</span></span><div class="footer-right"><span>Your data stays on your device.</span><button data-action="science">The science &amp; safety</button></div></footer>
+  <dialog id="sheet" aria-labelledby="sheet-title"><div class="sheet-header"><div><div class="eyebrow" id="sheet-eyebrow">ANATOFIT 30</div><h2 id="sheet-title"></h2></div><button class="icon-button" data-action="close-sheet" aria-label="Close drawer"><svg class="icon"><use href="#i-close"/></svg></button></div><div class="sheet-content" id="sheet-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="import-file" accept="application/json,.json" hidden aria-label="Import AnatoFit backup">
+  <noscript><div style="padding:30px;color:#c4f479;text-align:center">AnatoFit 30 needs JavaScript for workout timers and local logs. Please enable it in your browser.</div></noscript>
+  <script>
+  (() => {
+    'use strict';
+    const icon = (name, cls = '') => `<svg class="icon ${cls}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+    const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&#60;','>':'&#62;','"':'&quot;',"'":'&#39;'}[char]));
+    const BODY = 'Bodyweight', DB10 = '10kg DB', DB5 = '5kg DB', BAR = 'Pull-Up Bar';
+    const EQUIPMENT = [DB5, DB10, BAR, BODY];
+    const HEADS = {
+      upperChest:{name:'Upper Chest (Clavicular)',short:'Upper chest',group:'Chest'},
+      midChest:{name:'Mid/Lower Chest (Sternal)',short:'Mid / lower chest',group:'Chest'},
+      frontDelt:{name:'Front Delt',short:'Front delts',group:'Shoulders'},
+      lateralDelt:{name:'Lateral Delt',short:'Lateral delts',group:'Shoulders'},
+      rearDelt:{name:'Rear Delt',short:'Rear delts',group:'Shoulders'},
+      upperLats:{name:'Lats (Upper / Width)',short:'Lats / width',group:'Back'},
+      lowerLats:{name:'Lats (Lower Fibers)',short:'Lower lats',group:'Back'},
+      midBack:{name:'Mid-Back / Rhomboids (Thickness)',short:'Mid-back / rhomboids',group:'Back'},
+      bicepsLong:{name:'Biceps Long Head',short:'Biceps long head',group:'Biceps'},
+      bicepsShort:{name:'Biceps Short Head',short:'Biceps short head',group:'Biceps'},
+      brachialis:{name:'Brachialis / Forearm',short:'Brachialis',group:'Biceps'},
+      tricepsLong:{name:'Triceps Long Head',short:'Triceps long head',group:'Triceps'},
+      tricepsOther:{name:'Triceps Lateral/Medial Head',short:'Triceps lateral / medial',group:'Triceps'},
+      quads:{name:'Quads',short:'Quads',group:'Quads'},
+      hamstrings:{name:'Hamstrings',short:'Hamstrings',group:'Hamstrings & Glutes'},
+      glutes:{name:'Glutes',short:'Glutes',group:'Hamstrings & Glutes'},
+      calves:{name:'Calves',short:'Calves',group:'Calves'},
+      upperAbs:{name:'Upper Abs (Rectus Abdominis)',short:'Upper abs',group:'Core'},
+      lowerAbs:{name:'Lower Abs (Rectus Abdominis)',short:'Lower abs',group:'Core'},
+      obliques:{name:'Obliques',short:'Obliques',group:'Core'},
+      traps:{name:'Traps / Scapular Stabilizers',short:'Traps',group:'Traps & Grip'},
+      grip:{name:'Grip / Forearm Flexors',short:'Grip / forearms',group:'Traps & Grip'}
+    };
+    const GROUPS = ['Chest','Back','Shoulders','Quads','Hamstrings & Glutes','Calves','Biceps','Triceps','Core','Traps & Grip'];
+    const library = [];
+    // Each row becomes a complete exercise. Work time includes both sides for unilateral sets.
+    function addExercises(head, rows) {
+      rows.forEach(([id,name,equipment,sets,reps,restSeconds,workSeconds,target,cues,secondaryHeads = [],unit = 'reps']) => {
+        library.push({id,name,equipment,muscleGroup:HEADS[head].group,muscleHead:HEADS[head].name,head,sets,reps,restSeconds,workSeconds,target,cues,secondaryHeads,unit});
+      });
+    }
+    addExercises('upperChest', [
+      ['decline','Decline push-up',BODY,3,'8-12 reps (3s down)',45,50,8,['Brace feet low against a dry, solid wall; hands just wider than shoulders.','Keep ribs tucked. Lower your chest for 3 seconds; swap if feet slip.'],['frontDelt','tricepsOther']],
+      ['reverse-press','Reverse-grip floor press',DB10,2,'8-10 / arm (3s down)',45,80,8,['Lie on the floor with knees bent; hold one dumbbell with palm facing you.','Keep elbow close and wrist stacked. Touch upper arm down gently, then press.'],['midChest','tricepsOther','frontDelt']],
+      ['pike-chest','Paused decline push-up',BODY,2,'6-10 reps (2s bottom pause)',45,55,6,['Brace feet low against a dry, solid wall; use the floor-press swap if support is not secure.','Lower with elbows about 45 degrees from your torso; pause just above the floor, then press.'],['frontDelt','tricepsOther']],
+      ['upward-press','Slow reverse-grip floor press',DB5,2,'12-15 / arm (3s down)',45,120,12,['Lie with knees bent; hold the dumbbell palm facing you, wrist straight over elbow.','Keep elbow close; lower until upper arm gently touches the floor, then press without twisting.'],['midChest','frontDelt','tricepsOther']]
+    ]);
+    addExercises('midChest', [
+      ['floor-press','Single-arm floor press',DB10,2,'8-10 / arm (3s down)',45,80,8,['Lie with knees bent; keep the dumbbell above your elbow and free hand on ribs.','Lower until your upper arm lightly meets the floor. Press without twisting.'],['tricepsOther','frontDelt']],
+      ['pushup','Tempo push-up',BODY,2,'10-15 reps (3s down)',45,60,10,['Set hands just outside shoulder width; squeeze your glutes and brace your abs.','Lower chest and hips together with elbows about 45 degrees from your body.'],['tricepsOther','frontDelt']],
+      ['squeeze-press','Single-dumbbell squeeze press',DB10,2,'10-15 reps (2s squeeze)',45,65,10,['Lie on the floor; hold the dumbbell securely by its ends above your chest.','Squeeze inward as you press. Keep wrists straight and lower with control.'],['tricepsOther']],
+      ['light-floor-press','Slow single-arm floor press',DB5,2,'12-15 / arm (3s down)',45,120,12,['Lie flat with knees bent and one shoulder blade gently set against the floor.','Keep elbow below the wrist. Lower for 3 seconds and pause on the floor.'],['tricepsOther','frontDelt']]
+    ]);
+    addExercises('upperLats', [
+      ['pullup','Pronated pull-up',BAR,3,'5-8 reps (2s down)',60,35,5,['Use a secure bar with an overhand, just-outside-shoulder-width grip.','Pull elbows down toward your ribs. Keep legs still and lower under control.'],['bicepsLong','bicepsShort','brachialis','grip','traps']],
+      ['negative-pullup','Slow negative pull-up',BAR,3,'3-5 reps (5s down)',60,35,3,['Use a bar you can safely reach from the floor; lightly jump to chin-over-bar.','Lower for 5 seconds with shoulders controlled. Reset your feet between reps.'],['bicepsLong','bicepsShort','grip']],
+      ['lat-pullover','Single-dumbbell floor pullover',DB10,2,'10-12 reps (3s down)',45,50,10,['Lie on the floor and securely cup one dumbbell with both hands above your chest.','With soft elbows, reach overhead without arching ribs; pull back above your chest.'],['lowerLats']],
+      ['light-lat-pullover','Slow floor pullover',DB5,2,'12-15 reps (4s down)',45,75,12,['Lie down with knees bent; hold one dumbbell securely in both hands.','Lower overhead only as far as your shoulders allow; keep ribs down as you return.'],['lowerLats']]
+    ]);
+    addExercises('midBack', [
+      ['row','Single-arm bent-over row',DB10,2,'10-12 / arm (2s down)',45,75,10,['Hinge at your hips; support your free forearm on your front thigh.','Row toward the lower ribs, squeeze your shoulder blade, then lower without rotating.'],['rearDelt','lowerLats','upperLats','bicepsLong','bicepsShort','traps','grip']],
+      ['pause-row','Paused single-arm row',DB10,2,'8-10 / arm (2s hold)',45,80,8,['Hinge with a flat back and brace your free hand against your thigh.','Pull elbow toward your hip; hold the shoulder-blade squeeze for 2 seconds.'],['rearDelt','lowerLats','bicepsLong','grip']],
+      ['light-row','Slow bent-over row',DB5,2,'12-15 / arm (3s down)',45,120,12,['Stagger your feet and hinge, keeping your neck in line with your spine.','Draw elbow back and squeeze your shoulder blade; take 3 seconds to lower.'],['rearDelt','lowerLats','bicepsShort']],
+      ['prone-w','Prone W raise',BODY,2,'12-15 reps (3s squeeze)',45,65,12,['Lie face down, forehead hovering; bend elbows into a W shape.','Lift hands and elbows slightly and squeeze shoulder blades without lifting your chest.'],['rearDelt','traps']]
+    ]);
+    addExercises('lateralDelt', [
+      ['lateral','Strict lateral raise',DB5,2,'8-10 / arm (2s down)',45,65,8,['Stand tall with a soft elbow; keep the dumbbell slightly in front of your body.','Lead with your elbow to shoulder height. Lower for 2 seconds without swinging.']],
+      ['bent-lateral','Bent-arm lateral raise',DB5,2,'10-12 / arm (2s down)',45,75,10,['Bend your working elbow to 90 degrees and keep that angle fixed.','Raise your upper arm sideways to shoulder height; keep neck relaxed.']],
+      ['pause-lateral','Pause-and-lower lateral raise',DB5,2,'8-10 / arm (1s hold)',45,80,8,['Keep knees soft and ribs stacked; use only one arm at a time.','Raise sideways, pause below shoulder height, then slowly lower without leaning.']],
+      ['wall-lateral','Wall lateral-delt isometric',BODY,2,'25-30 sec hold / arm',45,65,25,['Stand sideways near a wall; bend the near elbow to 90 degrees.','Press the outside of your elbow into the wall as if raising your arm; breathe steadily.'],[],'seconds']
+    ]);
+    addExercises('rearDelt', [
+      ['rear-fly','Single-arm rear delt fly',DB5,2,'10-12 / arm (2s down)',45,75,10,['Hinge forward with a flat back; brace your free forearm on your thigh.','With a soft elbow, raise the dumbbell out to the side. Stop before your torso turns.'],['midBack']],
+      ['rear-row','Elbow-out rear delt row',DB5,2,'12-15 / arm (2s down)',45,90,12,['Hinge and let the weight hang below your shoulder, palm facing behind you.','Row elbow out at roughly 60 degrees; stop when the upper arm reaches your torso.'],['midBack']],
+      ['prone-t','Prone T raise',BODY,2,'12-15 reps (3s hold)',45,65,12,['Lie face down with arms out in a T and thumbs pointing up.','Lift arms slightly; keep forehead down and squeeze behind your shoulders.'],['midBack','traps']],
+      ['reverse-snow','Reverse snow angel',BODY,2,'10-12 reps (slow sweep)',45,55,10,['Lie face down with arms hovering by your hips and palms down.','Slowly sweep arms overhead and back without arching your lower back.'],['midBack','traps']]
+    ]);
+    addExercises('quads', [
+      ['bulgarian','Bulgarian split squat',DB10,3,'8-10 / leg (3s down)',60,90,8,['Hold 10 kg at your chest; lightly brace rear toes low against a solid wall.','Lower over your front leg, knee tracking toes. Swap to a split squat if support slips.'],['glutes']],
+      ['goblet','Tempo goblet squat',DB10,2,'10-15 reps (3s down)',60,60,10,['Hold the dumbbell at your chest; stand slightly wider than hip width.','Sit between your hips for 3 seconds; keep heels grounded and knees over toes.'],['glutes']],
+      ['split-squat','Stationary split squat',DB10,2,'8-10 / leg (3s down)',60,90,8,['Take a long split stance with both feet on the floor; hold the dumbbell at your chest.','Lower your rear knee toward the floor. Drive up through the front foot without bouncing.'],['glutes']],
+      ['body-split','Bodyweight 1.5-rep split squat',BODY,2,'8-10 / leg (1.5 reps)',45,95,8,['Stand in a split stance; keep your torso tall and both feet planted.','Lower, rise halfway, lower again, then stand. That is one rep; switch legs.'],['glutes']]
+    ]);
+    addExercises('hamstrings', [
+      ['rdl','Single-leg Romanian deadlift',DB10,2,'8-10 / leg (3s down)',60,90,8,['Hold the dumbbell opposite your standing leg; keep that knee slightly bent.','Push hips back, keeping them square; stand by driving the planted foot into the floor.'],['glutes','grip']],
+      ['kickstand-rdl','Kickstand Romanian deadlift',DB10,2,'10-12 / leg (3s down)',60,100,10,['Put most weight on your front leg; place rear toes a short step back for balance.','Hinge with a flat back and keep the dumbbell close; squeeze the front glute to stand.'],['glutes']],
+      ['light-rdl','Slow single-leg deadlift',DB5,2,'10-12 / leg (4s down)',45,120,10,['Hold the dumbbell opposite the working leg; keep your standing knee soft.','Take 4 seconds to hinge. Stop before your back rounds; return without twisting.'],['glutes']],
+      ['ham-walkout','Hamstring bridge walkout',BODY,2,'6-8 out-and-back reps',45,70,6,['Lie on your back, knees bent; lift hips and keep ribs down.','Walk heels away in small steps, then back in, keeping your hips lifted.'],['glutes']]
+    ]);
+    addExercises('calves', [
+      ['calf','Single-leg calf raise',DB10,2,'12-15 / leg (1s hold)',45,80,12,['Hold the dumbbell in one hand; lightly touch a wall with the other for balance.','Rise onto the ball of one foot, pause at the top, then lower slowly to the floor.']],
+      ['light-calf','Slow single-leg calf raise',DB5,2,'15-20 / leg (2s down)',45,110,15,['Stand on one leg on the floor with the dumbbell at your side.','Rise straight up through your big-toe side; control the descent and avoid rolling out.']],
+      ['body-calf','Paused bodyweight calf raise',BODY,2,'15-20 / leg (2s hold)',45,110,15,['Stand on one leg and use a wall only for balance.','Lift your heel as high as comfortable; pause 2 seconds and lower fully.']],
+      ['bent-calf','Bent-knee calf raise',DB10,2,'12-15 / leg (slow)',45,90,12,['Stand on one leg with a slight knee bend and the dumbbell at your side.','Keep the knee angle fixed while lifting and lowering your heel slowly.']]
+    ]);
+    addExercises('lowerAbs', [
+      ['knee-raise','Hanging knee raise',BAR,3,'8-12 reps (no swing)',45,40,8,['Hang from a secure bar with shoulders gently engaged and legs still.','Curl your pelvis toward your ribs as you lift knees; lower without swinging.'],['upperAbs','grip']],
+      ['leg-raise','Hanging bent-leg raise',BAR,2,'6-10 reps (2s down)',45,45,6,['Grip the bar firmly and keep a slight bend in your knees.','Raise thighs to hip height while curling your pelvis; lower slowly with no momentum.'],['upperAbs','grip']],
+      ['reverse-crunch','Slow reverse crunch',BODY,2,'12-15 reps (3s down)',45,60,12,['Lie on your back with hips and knees bent to 90 degrees.','Roll your tailbone just off the floor; lower vertebra by vertebra, not by swinging.'],['upperAbs']],
+      ['dead-bug','Loaded dead bug',DB5,2,'8-10 / side (slow)',45,70,8,['Lie on your back, holding one dumbbell securely above your chest with both hands.','Keep your lower back gently down as you extend one leg at a time; exhale on each rep.'],['upperAbs']]
+    ]);
+    addExercises('obliques', [
+      ['twist','Controlled Russian twist',DB5,2,'10-12 / side (feet down)',45,60,10,['Sit with knees bent and feet grounded; hold 5 kg close to your sternum.','Rotate your rib cage a little each way; move slowly and keep your lower back neutral.'],['upperAbs']],
+      ['side-bend','Single-arm side bend',DB5,2,'12-15 / side (2s down)',45,95,12,['Stand tall holding the dumbbell at one side, with knees soft.','Bend a short distance toward the weight; return to upright without leaning forward.']],
+      ['side-plank','Side plank',BODY,2,'25-30 sec hold / side',45,65,25,['Place your elbow under your shoulder; stack feet or stagger them for balance.','Lift hips into a straight line and breathe; stop if your shoulder feels pinched.'],['glutes'],'seconds'],
+      ['suitcase-march','Single-dumbbell suitcase march',DB10,2,'25-30 sec hold / side',45,65,25,['Stand tall with 10 kg at one side and ribs over your pelvis.','March slowly without leaning toward the weight; switch carrying hands after each side.'],['grip'],'seconds']
+    ]);
+    addExercises('bicepsLong', [
+      ['chinup','Underhand chin-up',BAR,3,'5-8 reps (2s down)',60,40,5,['Use a shoulder-width underhand grip on a securely installed bar.','Pull elbows toward your ribs until chin clears the bar; lower with control.'],['bicepsShort','lowerLats','upperLats','brachialis','grip']],
+      ['supinated-curl','Supinated single-arm curl',DB10,2,'8-10 / arm (3s down)',45,90,8,['Stand tall with palm facing forward and your elbow close to your side.','Curl without moving your shoulder forward; lower for 3 seconds.'],['bicepsShort']],
+      ['drag-curl','Single-arm drag curl',DB5,2,'12-15 / arm (slow)',45,100,12,['Hold the dumbbell palm forward; stand with ribs down.','Draw your elbow slightly back as the weight travels up your torso; lower slowly.'],['bicepsShort']],
+      ['self-curl','Self-resisted palm-up curl',BODY,2,'10-12 / arm (3s each way)',45,140,10,['Place your other hand on the working wrist, palm of working arm facing up.','Curl against steady downward hand pressure; use enough resistance to make reps challenging.'],['bicepsShort']]
+    ]);
+    addExercises('brachialis', [
+      ['hammer','Single-arm hammer curl',DB10,3,'8-10 / arm (2s down)',45,75,8,['Hold the dumbbell with your thumb pointing up and elbow by your ribs.','Curl without rocking your body; keep wrist neutral and lower slowly.'],['grip','bicepsLong']],
+      ['light-hammer','Slow hammer curl',DB5,2,'12-15 / arm (3s down)',45,120,12,['Stand with one dumbbell at your side and thumb facing forward.','Keep your elbow still; curl toward your shoulder and take 3 seconds to lower.'],['grip']],
+      ['cross-hammer','Cross-body hammer curl',DB10,2,'8-10 / arm (2s down)',45,75,8,['Keep a neutral grip and start with the dumbbell by your thigh.','Curl toward the opposite chest without rotating your wrist or swinging your shoulder.'],['grip','bicepsLong']],
+      ['reverse-curl','Single-arm reverse curl',DB5,2,'10-12 / arm (2s down)',45,80,10,['Hold the dumbbell with palm facing backward and wrist straight.','Curl with elbow pinned to your ribs; lower slowly and avoid bending your wrist.'],['grip']]
+    ]);
+    addExercises('tricepsLong', [
+      ['overhead','Single-arm overhead extension',DB5,2,'8-10 / arm (3s down)',45,70,8,['Hold 5 kg overhead with a straight wrist; gently support the elbow with your free hand.','Bend only the elbow to lower behind your head; extend without flaring ribs.'],['tricepsOther']],
+      ['two-hand-overhead','Two-hand overhead extension',DB10,2,'10-12 reps (3s down)',45,50,10,['Securely cup one end of the dumbbell with both hands overhead.','Keep elbows pointing forward; lower behind your head only through a comfortable range.'],['tricepsOther']],
+      ['floor-extension','Single-arm lying extension',DB5,2,'10-12 / arm (3s down)',45,95,10,['Lie on the floor and point your working elbow upward, slightly behind your shoulder.','Lower the weight beside your head, not over your face; straighten only the elbow.'],['tricepsOther']],
+      ['body-extension','Kneeling bodyweight triceps extension',BODY,2,'8-12 reps (slow)',45,50,8,['Kneel with hands on the floor well in front of shoulders; brace your trunk.','Bend elbows toward the floor, then press through your palms without moving your hips.'],['tricepsOther']]
+    ]);
+    addExercises('tricepsOther', [
+      ['diamond','Close-grip push-up',BODY,2,'8-12 reps (3s down)',45,45,8,['Set hands just inside shoulder width; a full diamond shape is optional.','Keep elbows close and body straight; lower slowly, then push the floor away.'],['midChest','frontDelt']],
+      ['knee-close','Kneeling close-grip push-up',BODY,2,'12-15 reps (3s down)',45,60,12,['Start on knees with hands under shoulders and a straight line from knees to head.','Keep elbows near your sides; lower chest between hands, then press up.'],['midChest','frontDelt']],
+      ['triceps-press','Neutral-grip floor press',DB10,2,'10-12 / arm (2s down)',45,90,10,['Lie on your back with one dumbbell above your shoulder, palm facing inward.','Keep elbow close to your ribs; lower upper arm to the floor, then straighten the elbow.'],['midChest']],
+      ['kickback','Single-arm triceps kickback',DB5,2,'10-12 / arm (1s squeeze)',45,80,10,['Hinge forward and hold your upper arm parallel to your torso.','Keep the upper arm still while straightening the elbow; pause, then bend slowly.'],['tricepsLong']]
+    ]);
+    addExercises('frontDelt', [
+      ['pike','Pike push-up',BODY,2,'6-10 reps (3s down)',45,45,6,['Set hips high in an upside-down V; hands shoulder width and knees soft.','Bend elbows diagonally back; lower your head between hands, then press up.'],['lateralDelt','tricepsOther']],
+      ['shoulder-press','Single-arm overhead press',DB10,2,'6-8 / arm (3s down)',60,70,6,['Start with the dumbbell at shoulder height; brace ribs over your pelvis.','Press overhead without leaning back; stop before your shoulder loses a comfortable path.'],['lateralDelt','tricepsOther']],
+      ['light-shoulder-press','Slow single-arm shoulder press',DB5,2,'10-12 / arm (3s down)',45,95,10,['Hold the dumbbell at shoulder height with palm slightly inward.','Press upward without shrugging your neck; take 3 seconds to return.'],['lateralDelt','tricepsOther']],
+      ['front-raise','Single-arm front raise',DB5,2,'10-12 / arm (2s down)',45,80,10,['Stand with the dumbbell in front of one thigh, palm inward.','Raise to shoulder height with a soft elbow; keep torso still and lower slowly.']]
+    ]);
+    addExercises('traps', [
+      ['scap-hang','Dead hang + scapular pull',BAR,2,'20s hang + 5 scapular pulls',45,45,5,['Hang from a secure bar, then keep elbows straight as you draw shoulders away from ears.','Lift your body only a few centimeters; release slowly without bending elbows.'],['grip','lowerLats']],
+      ['scap-pull','Scapular pull-up',BAR,2,'8-12 reps (2s hold)',45,50,8,['Start hanging with straight elbows and no leg movement.','Pull shoulder blades down to lift your torso slightly; pause without bending your arms.'],['grip','lowerLats']],
+      ['shrug','Single-arm dumbbell shrug',DB10,2,'12-15 / arm (2s hold)',45,100,12,['Stand tall holding the dumbbell at your side, free arm relaxed.','Lift your working shoulder straight up, hold 2 seconds, then lower; do not roll it.'],['grip']],
+      ['prone-y','Prone Y raise',BODY,2,'10-12 reps (3s hold)',45,60,10,['Lie face down with arms reaching into a Y and thumbs up.','Lift hands a few centimeters while keeping ribs on the floor; lengthen rather than shrug.'],['rearDelt']]
+    ]);
+    addExercises('lowerLats', [
+      ['hip-row','Close-elbow hip row',DB10,2,'10-12 / arm (2s down)',45,85,10,['Hinge and support your free hand on your thigh, keeping shoulders level.','Pull the dumbbell toward your hip with elbow close; lower into a controlled reach.'],['midBack','bicepsLong','grip']],
+      ['narrow-chin','Close-grip chin-up',BAR,2,'5-8 reps (3s down)',60,45,5,['Take an underhand grip slightly inside shoulder width; avoid forcing wrists together.','Drive elbows down toward hips with no swing; lower until arms are comfortably straight.'],['bicepsLong','bicepsShort','grip']],
+      ['lat-pause-pullover','Paused floor pullover',DB10,2,'10-12 reps (1s pause)',45,60,10,['Lie with knees bent and hold one dumbbell securely in both hands above your chest.','Reach overhead with soft elbows and ribs down; pause, then pull arms toward your torso.'],['upperLats']],
+      ['light-hip-row','Slow close-elbow hip row',DB5,2,'12-15 / arm (3s down)',45,120,12,['Hinge forward with a neutral back and free forearm supported on your thigh.','Keep elbow tucked and draw weight to your hip; lower for 3 seconds.'],['midBack','bicepsLong']]
+    ]);
+    addExercises('bicepsShort', [
+      ['concentration','Single-arm concentration curl',DB10,2,'8-10 / arm (3s down)',45,85,8,['In a wide squat, brace your working upper arm against your inner thigh.','Curl palm-up without lifting your elbow; lower slowly and keep your wrist straight.'],['bicepsLong']],
+      ['light-concentration','Slow concentration curl',DB5,2,'12-15 / arm (3s down)',45,120,12,['Take a wide, comfortable squat and brace the upper arm on your inner thigh.','Curl toward your shoulder, squeeze briefly, and lower without dropping the weight.'],['bicepsLong']],
+      ['wide-curl','Outward single-arm curl',DB5,2,'12-15 / arm (2s down)',45,95,12,['Pin your elbow by your side and angle your forearm slightly outward, palm up.','Curl without moving the elbow; use a comfortable wrist angle and controlled descent.'],['bicepsLong']],
+      ['underhand-pause','Paused underhand chin-up',BAR,2,'5-8 reps (1s hold)',60,45,5,['Use a comfortable underhand grip around shoulder width.','Pull smoothly, pause with chin above bar, then lower without letting shoulders collapse.'],['bicepsLong','lowerLats','grip']]
+    ]);
+    addExercises('glutes', [
+      ['bridge','Single-leg glute bridge',BODY,2,'12-15 / leg (2s hold)',45,100,12,['Lie with one foot flat near your hips and the other leg raised comfortably.','Drive through the planted foot, lift hips, and squeeze without arching your back.'],['hamstrings']],
+      ['loaded-bridge','Dumbbell glute bridge',DB10,2,'15-20 reps (2s hold)',45,80,15,['Lie with knees bent and hold the dumbbell securely over the crease of your hips.','Lift hips until torso and thighs align; pause, then lower without overextending.'],['hamstrings']],
+      ['light-bridge','Single-leg loaded bridge',DB5,2,'10-12 / leg (2s hold)',45,90,10,['Lie with one foot planted; secure the dumbbell over the working-side hip.','Push through your foot to lift hips evenly; pause and lower without tilting.'],['hamstrings']],
+      ['reverse-lunge','Goblet reverse lunge',DB10,2,'8-10 / leg (3s down)',60,90,8,['Hold the dumbbell at chest height and step one leg back into a long stance.','Lower the rear knee with a slight torso lean; push through the front foot to return.'],['quads']]
+    ]);
+    addExercises('upperAbs', [
+      ['crunch','Slow abdominal curl',BODY,2,'12-15 reps (2s squeeze)',45,60,12,['Lie with knees bent and hands across your chest; keep your neck long.','Exhale and curl shoulder blades just off the floor; lower without pulling your head.'],['lowerAbs']],
+      ['weighted-crunch','Dumbbell abdominal curl',DB5,2,'10-15 reps (2s squeeze)',45,60,10,['Hold the dumbbell against your chest while lying with knees bent.','Exhale and curl ribs toward your pelvis; keep the motion small and controlled.'],['lowerAbs']],
+      ['hollow','Tucked hollow-body hold',BODY,2,'25-30 sec hold',45,30,25,['Lie on your back, lift shoulders slightly, and bend knees toward your chest.','Press your lower back into the floor and breathe; extend legs only if that stays comfortable.'],['lowerAbs'],'seconds'],
+      ['plank','Hard-style forearm plank',BODY,2,'25-30 sec hold',45,30,25,['Place elbows under shoulders and make a straight line from head to heels.','Squeeze glutes and lightly draw elbows toward toes without moving; keep breathing.'],['lowerAbs','obliques'],'seconds']
+    ]);
+    addExercises('grip', [
+      ['dead-hang','Controlled dead hang',BAR,2,'20-30 sec hang',45,30,20,['Grip a securely installed bar and keep feet close enough to land safely.','Let arms lengthen comfortably; keep a light shoulder engagement and breathe.'],['traps'],'seconds'],
+      ['suitcase-hold','Single-dumbbell suitcase hold',DB10,2,'30-40 sec hold / hand',45,85,30,['Stand tall with the dumbbell by your side and shoulder gently set.','Grip firmly without leaning; switch hands after the hold and keep breathing.'],['obliques'],'seconds'],
+      ['wrist-curl','Single-arm wrist curl',DB5,2,'12-15 / arm (slow)',45,80,12,['In a squat, rest your forearm palm-up on your thigh with wrist just past the knee.','Curl the wrist through a small comfortable range; keep fingers securely around the handle.']],
+      ['reverse-wrist','Single-arm reverse wrist curl',DB5,2,'8-12 / arm (slow)',45,70,8,['Rest your forearm palm-down on your thigh with wrist free; support with your other hand if needed.','Lift the back of your hand slightly; use a small pain-free range and lower slowly.']]
+    ]);
+    const byId = Object.assign(Object.create(null),Object.fromEntries(library.map(exercise => [exercise.id,exercise])));
+    const DEFAULT_IDS = [
+      ['decline','floor-press','pullup','row','lateral','rear-fly'],
+      ['bulgarian','rdl','calf','knee-raise','twist'],
+      ['chinup','hammer','overhead','diamond','pike','scap-hang']
+    ];
+    const SCHEDULES = {2:[1,4],3:[1,3,5],4:[1,2,4,6],5:[1,2,3,5,6]};
+    const DAY_NAMES = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    function makeSplit(frequency) {
+      const templates = {
+        2:[['Full body A',['decline','row','lateral','goblet','rdl','knee-raise']],['Full body B',['floor-press','chinup','calf','overhead','twist','rear-fly']]],
+        3:[['Upper push & pull',DEFAULT_IDS[0]],['Legs, core & posterior',DEFAULT_IDS[1]],['Arms & full-body power',DEFAULT_IDS[2]]],
+        4:[['Chest & shoulders',['decline','floor-press','lateral','pike','diamond']],['Legs & posterior chain',['bulgarian','rdl','calf']],['Back & biceps',['pullup','row','rear-fly','chinup']],['Arms, core & grip',['hammer','overhead','knee-raise','twist','scap-hang']]],
+        5:[['Push',['decline','floor-press','lateral','pike']],['Pull',['pullup','row','rear-fly','chinup']],['Legs',['bulgarian','rdl','calf']],['Arms',['hammer','overhead','diamond']],['Core & grip',['knee-raise','twist','scap-hang']]]
+      };
+      return templates[frequency].map(([name,ids],i) => ({id:`day-${i+1}`,name,weekday:SCHEDULES[frequency][i],exerciseIds:[...ids]}));
+    }
+    const STORAGE_KEY = 'anatofit30.v1';
+    function initialState() {return {version:1,frequency:3,days:makeSplit(3),equipment:Object.fromEntries(EQUIPMENT.map(eq => [eq,true])),sound:true,vibration:true,history:[],session:null};}
+    let storageWorking = true;
+    let storageMessage = '';
+    function normalizeState(raw, importing = false) {
+      if (!raw || raw.version !== 1 || ![2,3,4,5].includes(raw.frequency) || !Array.isArray(raw.days) || raw.days.length !== raw.frequency || !Array.isArray(raw.history)) throw new Error('Not a valid AnatoFit 30 backup.');
+      const result = initialState();
+      result.frequency = raw.frequency;
+      result.days = raw.days.map((day,i) => {
+        if (!day || !Array.isArray(day.exerciseIds) || day.exerciseIds.some(id => typeof id !== 'string' || !byId[id]) || !Number.isInteger(day.weekday) || day.weekday < 0 || day.weekday > 6) throw new Error('The saved split has an invalid exercise or schedule.');
+        return {id:`day-${i+1}`,name:String(day.name || `Day ${i+1}`).slice(0,55),weekday:day.weekday,exerciseIds:[...new Set(day.exerciseIds)]};
+      });
+      EQUIPMENT.forEach(eq => {result.equipment[eq] = eq === BODY || raw.equipment?.[eq] !== false;});
+      result.sound = raw.sound !== false; result.vibration = raw.vibration !== false;
+      const cleanExercises = exercises => {
+        if (!Array.isArray(exercises) || exercises.length > 100) throw new Error('Invalid workout data.');
+        return exercises.map(ex => {
+          if (!ex || typeof ex.id !== 'string' || !byId[ex.id] || !Array.isArray(ex.logs) || ex.logs.length !== byId[ex.id].sets) throw new Error('Invalid set data.');
+          return {id:ex.id,logs:ex.logs.map(log => {
+            if (!log || !Number.isFinite(Number(log.reps)) || Number(log.reps) < 0 || Number(log.reps) > 999) throw new Error('Invalid rep count.');
+            return {done:log.done === true && Number(log.reps) > 0,reps:Math.round(Number(log.reps))};
+          })};
+        });
+      };
+      result.history = raw.history.map((entry,i) => {
+        if (!entry || !Number.isFinite(entry.endedAt) || !Number.isFinite(entry.startedAt) || !Number.isFinite(entry.duration)) throw new Error('Invalid workout history.');
+        const exercises = cleanExercises(entry.exercises);
+        return {id:String(entry.id || `import-${i}`),dayId:String(entry.dayId || ''),dayName:String(entry.dayName || 'Workout').slice(0,55),startedAt:entry.startedAt,endedAt:entry.endedAt,duration:Math.max(0,Math.min(1800,entry.duration)),complete:exercises.length > 0 && exercises.every(ex => ex.logs.every(log => log.done)),exercises};
+      });
+      if (raw.session && !importing) {
+        const session = raw.session;
+        if (Number.isFinite(session.startedAt) && Number.isFinite(session.endsAt) && result.days.some(day => day.id === session.dayId)) {
+          result.session = {...session,exercises:cleanExercises(session.exercises),remaining:Math.max(0,Math.min(1800000,Number(session.remaining) || 0)),paused:session.paused === true,restEndsAt:Number.isFinite(session.restEndsAt) ? session.restEndsAt : null,restRemaining:Math.max(0,Math.min(60000,Number(session.restRemaining) || 0)),restTotal:[45,60].includes(session.restTotal) ? session.restTotal : 45};
+        }
+      }
+      return result;
+    }
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return initialState();
+        try {return normalizeState(JSON.parse(raw));} catch(error) {storageMessage = 'Saved data could not be read. A fresh plan is ready; your original backup remains in browser storage until you make a change.';return initialState();}
+      } catch(error) {storageWorking = false;return initialState();}
+    }
+    let state = loadState();
+    let view = 'today';
+    let selectedDay = selectScheduledDay();
+    let weekOffset = 0;
+    let anatomyMode = 'trained';
+    let sheetState = null;
+    let sheetOpener = null;
+    let toastTimeout;
+    let audioContext;
+    let activeSetFocus = null;
+    const cueState = new Map();
+    const app = document.getElementById('app');
+    const dialog = document.getElementById('sheet');
+    // Save actions immediately. Persisted deadlines restore timers without per-tick storage writes.
+    function saveState() {
+      try {localStorage.setItem(STORAGE_KEY,JSON.stringify(state));storageWorking = true;} catch(error) {storageWorking = false;}
+      document.getElementById('storage-warning').hidden = storageWorking;
+    }
+    function selectScheduledDay() {
+      if (state.session) return Math.max(0,state.days.findIndex(day => day.id === state.session.dayId));
+      const weekday = new Date().getDay();
+      let best = 0, distance = 8;
+      state.days.forEach((day,i) => {const delta = (day.weekday - weekday + 7) % 7;if(delta < distance){distance = delta;best = i;}});
+      return best;
+    }
+    function getDay() {return state.days[selectedDay] || state.days[0];}
+    function getIds() {return state.session && state.session.dayId === getDay().id ? state.session.exercises.map(ex => ex.id) : getDay().exerciseIds;}
+    function estimate(ids) {
+      if (!ids.length) return 0;
+      return Math.ceil((120 + ids.reduce((sum,id) => sum + byId[id].sets*(byId[id].workSeconds + byId[id].restSeconds),0) - byId[ids.at(-1)].restSeconds) / 60);
+    }
+    function coverage(ids, includeAssisting = true) {
+      const result = new Set();
+      ids.forEach(id => {const ex = byId[id];if (!ex) return;result.add(ex.head);if(includeAssisting) ex.secondaryHeads.forEach(head => result.add(head));});
+      return result;
+    }
+    function totalSets(exercises) {return exercises.reduce((n,ex) => n + (ex.logs ? ex.logs.length : ex.sets),0);}
+    function doneSets(exercises) {return exercises.reduce((n,ex) => n + ex.logs.filter(log => log.done && log.reps > 0).length,0);}
+    function sessionRemaining() {return state.session ? Math.max(0,state.session.paused ? state.session.remaining : state.session.endsAt - Date.now()) : 0;}
+    function clock(milliseconds) {const seconds = Math.max(0,Math.ceil(milliseconds/1000));return `${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(seconds%60).padStart(2,'0')}`;}
+    function dateKey(date) {const d = new Date(date);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
+    function weekStart(offset = 0) {const date = new Date();date.setHours(0,0,0,0);date.setDate(date.getDate() - (date.getDay()+6)%7 + offset*7);return date;}
+    function weekHistory(offset = weekOffset) {const start = weekStart(offset);const end = new Date(start);end.setDate(end.getDate()+7);return state.history.filter(entry => entry.endedAt >= +start && entry.endedAt < +end);}
+    function trainedHeads(entries) {return coverage(entries.flatMap(entry => entry.exercises.filter(ex => ex.logs.some(log => log.done && log.reps > 0)).map(ex => ex.id)));}
+    function weeklyStreak() {let streak = 0, offset = 0;if(!weekHistory(0).some(entry => entry.complete)) offset = -1;while(weekHistory(offset).some(entry => entry.complete)){streak++;offset--;if(streak > state.history.length) break;}return streak;}
+    function hasEquipment(exercise) {return state.equipment[exercise.equipment];}
+    function prettyEquipment(eq) {return eq === DB5 ? '5 kg dumbbell' : eq === DB10 ? '10 kg dumbbell' : eq === BAR ? 'Pull-up bar' : 'Bodyweight';}
+    function equipmentIcon(eq) {return eq === BAR ? 'bar' : eq === BODY ? 'body' : 'dumbbell';}
+    function availableAlternatives(exercise, ids = []) {return library.filter(ex => ex.id !== exercise.id && ex.muscleHead === exercise.muscleHead && hasEquipment(ex) && !ids.includes(ex.id)).slice(0,3);}
+    function pageHeading(title,subtitle,kicker = 'YOUR DAILY DOSE OF STRONG') {
+      return `<div class="page-heading"><div><div class="eyebrow"><span class="dot"></span>${kicker}</div><h1>${title}</h1><p>${subtitle}</p></div><div class="date-label">${icon('calendar')}<span>${new Date().toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}).toUpperCase()}</span></div></div>`;
+    }
+    function shortDayName(day,i) {if(state.frequency === 3 && ['Upper push & pull','Legs, core & posterior','Arms & full-body power'].includes(day.name)) return ['Upper body','Legs & core','Arms & power'][i];return escapeHTML(day.name);}
+    function primaryDescription(ids) {
+      const groups = [...new Set(ids.map(id => byId[id].muscleGroup))];
+      if (groups.length <= 3) return groups.join(', ').replace(/, ([^,]*)$/,' & $1') + '. A little stronger, set by set.';
+      return 'A balanced session. Intentional reps, from start to finish.';
+    }
+    function renderToday() {
+      const day = getDay(), ids = getIds(), planned = estimate(ids), active = state.session && state.session.dayId === day.id;
+      const completed = active ? doneSets(state.session.exercises) : 0;
+      const total = ids.reduce((n,id) => n + byId[id].sets,0);
+      const primary = coverage(ids,false);
+      const equipment = [...new Set(ids.map(id => byId[id].equipment))];
+      const missing = ids.filter(id => !hasEquipment(byId[id]));
+      const todayScheduled = day.weekday === new Date().getDay();
+      const defaultHeader = state.days.some(d => d.weekday === new Date().getDay()) ? 'YOUR DAILY DOSE OF STRONG' : 'REST DAY? YOUR NEXT SESSION IS READY';
+      return `${pageHeading("Today's workout",'Simple equipment. Intentional reps. Stronger every week.',defaultHeader)}
+        <div class="workout-layout">
+          <section class="workout-overview" aria-label="Workout overview">
+            <div class="day-tabs" role="tablist" aria-label="Workout days">${state.days.map((d,i) => `<button role="tab" id="day-tab-${i}" aria-controls="day-overview" aria-selected="${selectedDay === i}" class="day-tab ${selectedDay === i ? 'active' : ''}" data-action="select-day" data-index="${i}" ${state.session && state.session.dayId !== d.id ? 'disabled title="Finish your active workout to change days"' : ''}><span class="day-label">DAY ${String(i+1).padStart(2,'0')}${selectedDay === i ? '<span class="dot"></span>' : ''}<span style="margin-left:auto;font-size:8px;letter-spacing:.5px">${DAY_NAMES[d.weekday].slice(0,3).toUpperCase()}</span></span><span class="day-title">${shortDayName(d,i)}</span></button>`).join('')}</div>
+            <div class="overview-body" id="day-overview" role="tabpanel" aria-labelledby="day-tab-${selectedDay}">
+              <div class="workout-title-row"><h2>${escapeHTML(day.name)}</h2><span class="duration-badge" title="Includes a 2-minute warm-up and prescribed rest; actual pace varies.">${icon('clock')}<span>${planned ? `${planned} min` : 'No exercises'}</span></span></div>
+              <p class="workout-description">${escapeHTML(primaryDescription(ids))}</p>
+              <div class="equipment-line">${equipment.map((eq,i) => `${i ? '<span class="equipment-separator">/</span>' : ''}${icon(equipmentIcon(eq))}<span style="${state.equipment[eq] ? '' : 'color:var(--amber)'}">${prettyEquipment(eq)}</span>`).join('')}</div>
+              ${planned > 30 ? `<div class="plan-warning">${icon('warning')}<span>This plan is ${planned} minutes. Remove a group in Your Split to fit the 30-minute cap.</span></div>` : ''}
+              ${missing.length ? `<div class="plan-warning">${icon('warning')}<span>${missing.length} exercise${missing.length > 1 ? 's need' : ' needs'} unavailable equipment. Swap ${missing.length > 1 ? 'them' : 'it'} below, or update your kit.</span></div>` : ''}
+              <button class="primary-button start-button" data-action="${active ? 'finish-prompt' : 'start'}" ${!ids.length ? 'disabled' : ''}><span class="button-copy">${icon(active ? (completed === total ? 'check' : 'dumbbell') : 'play')}<span>${active ? (completed === total ? 'All Sets Done. Finish Strong.' : `Finish Workout (${completed}/${total} sets)`) : 'Start 30-Min Workout'}</span></span>${icon('arrow')}</button>
+              <p class="start-note">${active ? 'Log your reps, then tap a set. Rest starts automatically.' : `2-min warm-up included<span class="dot"></span>${todayScheduled ? 'Your only job: show up.' : `Scheduled ${DAY_NAMES[day.weekday]}. Train when it suits you.`}`}</p>
+            </div>
+            <button class="mobile-focus" data-action="coverage"><span class="mobile-focus-icon">${icon('body')}</span><span class="mobile-focus-copy"><strong>Today's muscle focus <span class="amber" style="font-size:9px;margin-left:5px">${primary.size} regions</span></strong><small>${[...primary].map(head => HEADS[head].short).join(' / ')}</small></span>${icon('chevron')}</button>
+          </section>
+          <aside class="focus-panel" aria-label="Today's muscle head coverage">${coverageMarkup(ids)}</aside>
+          <section class="exercise-section" aria-label="Exercises">
+            <div class="section-heading"><h2>The game plan</h2><span class="eyebrow">${String(ids.length).padStart(2,'0')} EXERCISES <span style="padding:0 5px;color:#414d5d">/</span> ${total} SETS</span></div>
+            <div class="exercise-list">${ids.map((id,index) => exerciseCard(byId[id],index,active)).join('')}</div>
+            ${!ids.length ? `<div class="empty-state">${icon('dumbbell')}<h3>Make room for your next rep.</h3><p>Add a muscle group to this day to build your workout.</p><button class="secondary-button" data-action="navigate" data-view="split">Customize this day ${icon('arrow')}</button></div>` : ''}
+            <div class="workout-bottom-note">${icon('info')}<p>Leave 1-2 good reps in the tank. For one-sided moves, finish both sides before checking a set. The goal is better reps, not just more.</p></div>
+            ${active ? '<button class="secondary-button w-full finish-footer" data-action="finish-prompt">Save &amp; finish workout</button>' : ''}
+          </section>
+        </div>`;
+    }
+    function exerciseCard(ex,index,active) {
+      const sessionExercise = active ? state.session.exercises[index] : null;
+      const logs = sessionExercise ? sessionExercise.logs : Array.from({length:ex.sets},() => ({done:false,reps:ex.target}));
+      const isComplete = logs.every(log => log.done);
+      const isStarted = logs.some(log => log.done);
+      const previous = [...state.history].reverse().flatMap(entry => entry.exercises).find(item => item.id === ex.id && item.logs.some(log => log.done));
+      let nudge = '';
+      if(previous){const values = previous.logs.filter(log => log.done).map(log => log.reps);const best = Math.max(...values);nudge = ex.unit === 'seconds' ? `Best last time: ${best}s. Try ${Math.min(999,best+5)}s with steady breathing.` : `Hit ${best} reps last time. Aim for ${Math.min(999,best+2)}, or slow the lowering to 3s.`;}
+      const unavailable = !hasEquipment(ex);
+      return `<article class="exercise-card ${isComplete ? 'is-complete' : ''} ${unavailable ? 'is-unavailable' : ''}" style="--index:${index}" id="exercise-${index}">
+        <div class="exercise-top"><span class="exercise-number">${isComplete ? icon('check','small-icon') : String(index+1).padStart(2,'0')}</span><div class="exercise-title"><h3>${escapeHTML(ex.name)}</h3><div class="muscle-tag"><span class="dot"></span>${escapeHTML(ex.muscleHead)}</div></div><button class="swap-button" data-action="swap" data-index="${index}" aria-label="Swap ${escapeHTML(ex.name)}" ${isStarted ? 'disabled title="A logged exercise cannot be swapped"' : ''}>${icon('swap')}Swap</button></div>
+        <div class="exercise-prescription"><span class="exercise-equipment" aria-label="${prettyEquipment(ex.equipment)}" title="${prettyEquipment(ex.equipment)}">${icon(equipmentIcon(ex.equipment))}${ex.equipment === DB10 ? '10 kg' : ex.equipment === DB5 ? '5 kg' : ex.equipment === BAR ? 'Bar' : 'Bodyweight'}</span><span class="meta-divider"></span><strong>${ex.sets} sets</strong><span class="meta-divider"></span><span>${escapeHTML(ex.reps)}</span><span class="rest-label">${icon('timer')}${ex.restSeconds}s rest</span></div>
+        ${unavailable ? `<p class="amber" style="font-size:10px;margin-top:8px">${prettyEquipment(ex.equipment)} is switched off. Swap to match your kit.</p>` : ''}
+        <details class="exercise-cues" data-cues="${ex.id}" ${(cueState.has(ex.id) ? cueState.get(ex.id) : index === 0) ? 'open' : ''}><summary>${icon('chevron')}Form, not guesswork</summary><ul class="cue-list">${ex.cues.map(cue => `<li>${escapeHTML(cue)}</li>`).join('')}</ul></details>
+        <div class="set-track">${logs.map((log,set) => `<div class="set-cell ${log.done ? 'checked' : ''}"><button class="set-toggle" id="set-${index}-${set}" role="checkbox" aria-checked="${log.done}" aria-label="${log.done ? 'Uncheck' : 'Complete'} set ${set+1} of ${escapeHTML(ex.name)}" data-action="check-set" data-index="${index}" data-set="${set}" ${unavailable && !active ? 'disabled' : ''}><span class="set-box">${log.done ? icon('check') : ''}</span>Set ${set+1}</button><input class="rep-input" id="rep-${index}-${set}" data-rep-index="${index}" data-rep-set="${set}" type="number" inputmode="numeric" min="1" max="999" step="1" value="${log.reps}" aria-label="${ex.unit === 'seconds' ? 'Seconds' : 'Reps'} for ${escapeHTML(ex.name)}, set ${set+1}${/\/ (arm|leg|side|hand)/.test(ex.reps) ? ', per side' : ''}" ${!active ? 'disabled' : ''}><span class="rep-unit">${ex.unit === 'seconds' ? 's' : 'rep'}</span></div>`).join('')}</div>
+        <div class="set-hint"><span>${active ? 'Tap a set to log it + start rest' : 'Ready when you are'}</span><span>${ex.unit === 'seconds' ? 'Log seconds' : /\/ (arm|leg|side)/.test(ex.reps) ? 'Log reps per side' : 'Log your reps'}</span></div>
+        ${nudge ? `<p class="progression-note">${icon('trend')}${escapeHTML(nudge)}</p>` : ''}
+      </article>`;
+    }
+    function anatomySVG(primary,secondary = new Set(),back = false,mode = 'focus') {
+      const muscle = (head,path) => {
+        const targeted = primary.has(head), assisting = secondary.has(head) && !targeted;
+        const fill = targeted ? (mode === 'trained' ? '#58b98d' : '#c69a5b') : assisting ? '#526b62' : '#29323e';
+        const stroke = targeted ? (mode === 'trained' ? '#82dbb1' : '#e0b97f') : assisting ? '#789186' : '#3d4857';
+        return `<path class="muscle ${targeted && mode === 'focus' ? 'focus' : ''}" d="${path}" fill="${fill}" fill-opacity="${targeted ? '.85' : '.65'}" stroke="${stroke}" stroke-width=".65"><title>${escapeHTML(HEADS[head].name)}</title></path>`;
+      };
+      const pair = (head,path) => muscle(head,path) + `<g transform="translate(170 0) scale(-1 1)">${muscle(head,path)}</g>`;
+      const baseArm = 'M57 70C43 68 34 82 32 103L27 135 19 166 12 200 9 215 13 225 18 226 20 217 23 223 27 219 26 202 35 178 41 154 49 129 56 109 61 89Z';
+      const baseLeg = 'M61 202C55 221 52 246 54 272L53 295 50 331 47 359 40 379Q40 385 48 386L62 385 66 375 66 352 71 316 73 289 79 265 85 239 83 216Z';
+      let shapes = '';
+      if(!back) {
+        shapes += pair('upperChest','M59 85Q64 75 80 76L83 80 82 92Q71 86 59 94Z');
+        shapes += pair('midChest','M59 96Q68 89 82 95L82 111Q72 119 61 109Z');
+        shapes += pair('frontDelt','M52 73Q39 77 36 96L42 104 52 90 59 82Z');
+        shapes += pair('lateralDelt','M39 80Q33 89 32 104L36 112 41 101 43 87Z');
+        shapes += pair('bicepsLong','M42 105Q35 115 31 138L33 147Q41 134 46 111Z');
+        shapes += pair('bicepsShort','M47 107 42 130 36 149 40 151Q49 128 51 112Z');
+        shapes += pair('brachialis','M31 131 27 150 30 160 35 150Z');
+        shapes += pair('grip','M29 158Q23 176 19 199L24 205 34 177 38 157 34 151Z');
+        shapes += pair('upperAbs','M72 120Q77 117 82 120L82 134 72 134ZM72 138 82 138 82 150 72 149ZM73 153 82 154 82 166 73 164Z');
+        shapes += pair('lowerAbs','M73 169 82 171 82 195 75 189Z');
+        shapes += pair('obliques','M61 117 68 121 69 134 63 130ZM63 134 70 139 70 151 64 147ZM65 151 70 156 71 171 67 165Z');
+        shapes += pair('quads','M62 215Q56 236 59 266L63 282 70 279 78 246 80 225 72 221ZM78 252 72 274 72 289 77 280 82 252Z');
+        shapes += pair('calves','M59 291 56 309 55 337 59 351 64 330 68 300 66 289Z');
+      } else {
+        shapes += pair('traps','M76 60 83 64 83 109 73 92 59 78Z');
+        shapes += pair('rearDelt','M55 73Q40 74 36 93L40 103 49 99 61 83Z');
+        shapes += pair('lateralDelt','M37 83 33 100 35 109 42 103Z');
+        shapes += pair('midBack','M64 91 74 96 81 113 79 132 65 119 60 103Z');
+        shapes += pair('upperLats','M59 111 65 124 78 137 78 148 67 155 60 139Z');
+        shapes += pair('lowerLats','M66 153 80 142 81 175 74 186 66 170Z');
+        shapes += pair('tricepsLong','M45 105 50 110Q46 135 39 148L35 144 39 120Z');
+        shapes += pair('tricepsOther','M36 105 41 108 35 131 32 148 28 143 32 122Z');
+        shapes += pair('grip','M30 153 36 155 32 176 23 201 19 200 22 176Z');
+        shapes += pair('glutes','M64 191Q75 183 83 196L83 219Q70 231 60 216Z');
+        shapes += pair('hamstrings','M61 225Q67 234 73 228L80 229 76 258 70 281 62 279 57 253Z');
+        shapes += pair('calves','M60 289 66 286Q73 306 66 331L60 347 56 329Q51 308 60 289Z');
+      }
+      return `<svg viewBox="0 0 170 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${back ? 'Back' : 'Front'} anatomy: ${[...primary].map(head => HEADS[head].short).join(', ')} highlighted"><g fill="#1a222d" stroke="#435060" stroke-width="1"><ellipse cx="85" cy="31" rx="17" ry="22"/><path d="M75 51 74 62 64 68 72 77 85 80 98 77 106 68 96 62 95 51"/><path d="M60 69 73 63 85 72 97 63 110 69 120 94 111 139 107 176 111 208 101 231 85 240 69 231 59 208 63 176 59 139 50 94Z"/><path d="${baseArm}"/><path d="${baseArm}" transform="translate(170 0) scale(-1 1)"/><path d="${baseLeg}"/><path d="${baseLeg}" transform="translate(170 0) scale(-1 1)"/></g>${shapes}<g fill="none" stroke="#4d5969" stroke-width=".65" opacity=".65"><path d="M85 77v113M76 54q9 4 18 0M65 286l5 2M100 288l5-2M53 353l8 3m48 0 8-3M71 70l12 5m4 0 12-5"/>${back ? '<path d="M78 183q7-4 14 0M85 191v33M78 111l7 10 7-10"/>' : '<path d="M72 198q13 13 26 0M69 207l15 15m2 0 15-15M82 191h6"/>'}</g></svg>`;
+    }
+    function anatomyPair(primary,secondary,mode = 'focus') {return `<div class="anatomy-stage"><div class="anatomy-figure"><span class="figure-label">FRONT</span>${anatomySVG(primary,secondary,false,mode)}</div><div class="anatomy-figure"><span class="figure-label">BACK</span>${anatomySVG(primary,secondary,true,mode)}</div></div>`;}
+    function coverageMarkup(ids) {
+      const primary = coverage(ids,false), all = coverage(ids);
+      return `<div class="focus-panel-heading"><h2>Today's muscle focus</h2><span class="focus-count">${String(primary.size).padStart(2,'0')} REGIONS</span></div><p class="focus-description">Every rep has a purpose.</p>
+        ${anatomyPair(primary,all)}
+        <div class="anatomy-legend"><span><i class="dot" style="color:var(--amber)"></i>Primary focus</span><span><i class="dot" style="color:#6f8b7d"></i>Also working</span><span><i class="dot" style="color:#3e4b5c"></i>Other</span></div>
+        <div class="focus-list">${[...primary].map((head,index) => `<button class="focus-region" data-action="focus-exercise" data-head="${head}" title="${escapeHTML(HEADS[head].name)}" aria-label="Find exercise for ${escapeHTML(HEADS[head].name)}"><span><i class="dot"></i>${escapeHTML(HEADS[head].short)}</span><span class="region-number">${String(index+1).padStart(2,'0')}</span></button>`).join('')}</div>
+        <button class="anatomy-link" data-action="navigate" data-view="progress"><span>Explore your anatomy</span>${icon('arrow')}</button>
+        <p style="font-size:9px;line-height:1.7;color:var(--dim);margin-top:11px">Highlights show emphasis, not isolation.<br>A stronger whole, one session at a time.</p>`;
+    }
+    function renderSplit() {
+      const planHeads = coverage(state.days.flatMap(day => day.exerciseIds));
+      const missing = Object.keys(HEADS).filter(head => !planHeads.has(head));
+      const over = state.days.filter(day => estimate(day.exerciseIds) > 30);
+      return `${pageHeading('Your week. Your rhythm.','A little structure. A lot of room to make it yours.','CUSTOMIZE YOUR SPLIT')}
+        ${state.session ? `<div class="plan-warning">${icon('info')}<span>Your session is live. Finish it before editing the split; your workout stays exactly as you started it.</span></div>` : ''}
+        <div class="split-top"><div><h2>How many days work for you?</h2><p>Spread your training across the week. Rest days count, too.</p></div><div class="frequency-buttons" aria-label="Training days per week">${[2,3,4,5].map(n => `<button class="frequency-button ${state.frequency === n ? 'selected' : ''}" aria-pressed="${state.frequency === n}" data-action="frequency" data-number="${n}" ${state.session ? 'disabled' : ''}>${n}<span>DAYS / WEEK</span></button>`).join('')}</div></div>
+        ${over.length ? `<div class="plan-warning">${icon('warning')}<span>${over.map(day => `${escapeHTML(day.name)}: ${estimate(day.exerciseIds)} min`).join('; ')}. Remove a muscle group or spread the work across more days to stay under 30 minutes.</span></div>` : ''}
+        <div class="split-grid">${state.days.map((day,index) => {
+          const groups = [...new Set(day.exerciseIds.map(id => byId[id].muscleGroup))], minutes = estimate(day.exerciseIds);
+          return `<article class="split-card"><div class="split-card-top"><span class="eyebrow">DAY ${String(index+1).padStart(2,'0')}</span><span class="badge ${minutes > 30 ? 'badge-red' : 'badge-green'}">${icon('clock','small-icon')}${minutes} min planned</span></div><input class="day-name-input" data-day-name="${index}" value="${escapeHTML(day.name)}" maxlength="55" aria-label="Name for day ${index+1}" ${state.session ? 'disabled' : ''}><label class="schedule-control">On your calendar<select data-weekday="${index}" aria-label="Scheduled weekday for day ${index+1}" ${state.session ? 'disabled' : ''}>${DAY_NAMES.map((name,n) => `<option value="${n}" ${day.weekday === n ? 'selected' : ''}>${name}</option>`).join('')}</select></label><div class="split-groups">${groups.map(group => `<div class="split-group"><span>${escapeHTML(group)}</span><button class="icon-button" data-action="remove-group" data-index="${index}" data-group="${escapeHTML(group)}" aria-label="Remove ${escapeHTML(group)} from ${escapeHTML(day.name)}" ${state.session ? 'disabled' : ''}>${icon('close')}</button></div>`).join('')}</div><button class="secondary-button add-group-button" data-action="add-group" data-index="${index}" ${state.session ? 'disabled' : ''}>${icon('plus','small-icon')}Add a muscle group</button><div class="split-card-footer"><span>${day.exerciseIds.length} exercises / ${day.exerciseIds.reduce((n,id) => n+byId[id].sets,0)} sets</span><span>${minutes > 30 ? '<span class="amber">Over 30-min budget</span>' : 'Warm-up + rest included'}</span></div></article>`;
+        }).join('')}</div>
+        <section class="plan-coverage"><div class="plan-coverage-head"><div><h3>Your whole-week anatomy coverage</h3><p>${missing.length ? `Not yet covered: ${missing.map(head => HEADS[head].short).join(', ')}.` : 'All 22 tracked regions are included across your week, through primary and assisting work.'}</p></div><span class="badge ${missing.length ? 'badge-amber' : 'badge-green'}">${planHeads.size} / ${Object.keys(HEADS).length} regions</span></div><div class="coverage-track"><span style="width:${planHeads.size/Object.keys(HEADS).length*100}%"></span></div><p>Coverage is a planning aid, not a measure of training volume or guaranteed growth. Your edits save automatically; previous workout logs never change.</p><div style="margin-top:13px"><button class="text-button" data-action="reset-split" ${state.session ? 'disabled' : ''}>${icon('swap','small-icon')}Restore the original 3-day split</button></div></section>`;
+    }
+    function renderProgress() {
+      const entries = weekHistory(), heads = trainedHeads(entries), totalHeads = Object.keys(HEADS).length;
+      const count = entries.filter(entry => entry.complete).length, sets = entries.reduce((n,entry) => n+doneSets(entry.exercises),0);
+      const start = weekStart(weekOffset), end = new Date(start);end.setDate(end.getDate()+6);
+      const label = weekOffset === 0 ? 'This week' : `${start.toLocaleDateString('en-US',{month:'short',day:'numeric'})} - ${end.toLocaleDateString('en-US',{month:'short',day:'numeric'})}`;
+      const highlight = anatomyMode === 'trained' ? heads : new Set(Object.keys(HEADS).filter(head => !heads.has(head)));
+      return `${pageHeading('Progress, from every angle.','Small wins add up. This is what showing up looks like.','YOUR PROGRESS & ANATOMY')}
+        <div class="progress-toolbar"><div class="week-control"><button class="icon-button" data-action="week" data-direction="-1" aria-label="Previous week">${icon('left')}</button><span class="week-title">${label}</span><button class="icon-button" data-action="week" data-direction="1" aria-label="Next week" ${weekOffset === 0 ? 'disabled' : ''}>${icon('chevron')}</button></div><button class="text-button" data-action="export">${icon('download')}Export your data</button></div>
+        <div class="progress-stats"><div class="progress-stat"><div class="progress-stat-label">${icon('dumbbell')}Workouts completed</div><div class="progress-stat-value">${count}<small> / ${state.frequency}</small></div><div class="progress-stat-note">Your weekly intention</div></div><div class="progress-stat"><div class="progress-stat-label">${icon('check')}Sets in the bank</div><div class="progress-stat-value">${sets}</div><div class="progress-stat-note">Every good rep counts</div></div><div class="progress-stat"><div class="progress-stat-label">${icon('fire')}Week streak</div><div class="progress-stat-value">${weeklyStreak()}<small> ${weeklyStreak() === 1 ? 'week' : 'weeks'}</small></div><div class="progress-stat-note">Consecutive active weeks</div></div></div>
+        <div class="week-calendar" aria-label="Workouts this week">${Array.from({length:7},(_,i) => {const date = new Date(start);date.setDate(date.getDate()+i);const dayEntries = entries.filter(entry => dateKey(entry.endedAt) === dateKey(date));const complete = dayEntries.some(entry => entry.complete), partial = dayEntries.length > 0 && !complete;return `<div class="calendar-day"><span>${['MON','TUE','WED','THU','FRI','SAT','SUN'][i]}</span><span class="calendar-circle ${state.days.some(day => day.weekday === date.getDay()) ? 'planned' : ''} ${dateKey(date) === dateKey(Date.now()) ? 'today' : ''} ${complete ? 'completed' : partial ? 'partial' : ''}" title="${date.toLocaleDateString()}: ${complete ? 'Workout completed' : partial ? 'Partial workout logged' : state.days.some(day => day.weekday === date.getDay()) ? 'Planned training day' : 'Rest day'}">${complete ? icon('check') : date.getDate()}</span></div>`;}).join('')}</div>
+        <div class="anatomy-progress-layout"><section class="progress-anatomy"><div class="flex items-center justify-between"><h2>Your anatomy map</h2>${heads.size === totalHeads ? '<span class="badge badge-green">100% Complete</span>' : `<span class="badge badge-green">${Math.round(heads.size/totalHeads*100)}%</span>`}</div><p class="coverage-detail"><strong>${heads.size} of ${totalHeads}</strong> tracked regions trained</p><div class="progress-mode"><button class="${anatomyMode === 'trained' ? 'active' : ''}" aria-pressed="${anatomyMode === 'trained'}" data-action="anatomy-mode" data-mode="trained">Trained this week</button><button class="${anatomyMode === 'remaining' ? 'active' : ''}" aria-pressed="${anatomyMode === 'remaining'}" data-action="anatomy-mode" data-mode="remaining">Still to go</button></div>${anatomyPair(highlight,new Set(),anatomyMode === 'trained' ? 'trained' : 'focus')}<div class="coverage-track"><span style="width:${heads.size/totalHeads*100}%;background:var(--green)"></span></div><p class="anatomy-note">A region counts after at least one logged set, including assisting work. Coverage is not a measure of equal stimulus.</p></section>
+        <section class="region-groups" aria-label="Muscle head checklist">${GROUPS.map(group => `<div><h3 class="region-group-title">${escapeHTML(group)}</h3>${Object.entries(HEADS).filter(([,data]) => data.group === group).map(([head,data]) => `<button class="region-progress-row ${heads.has(head) ? 'trained' : ''}" data-action="inspect-head" data-head="${head}"><span class="region-check">${heads.has(head) ? icon('check') : ''}</span><span>${escapeHTML(data.short)}</span><span class="sr-only">${heads.has(head) ? ', trained' : ', not trained this week'}</span></button>`).join('')}</div>`).join('')}</section></div>
+        <section class="history-section"><div class="section-heading"><h2>Your sessions</h2><span class="eyebrow">${entries.length} SAVED THIS WEEK</span></div>${entries.length ? [...entries].reverse().map(entry => `<button class="history-row" data-action="history" data-id="${escapeHTML(entry.id)}"><span class="history-icon" ${!entry.complete ? 'style="color:var(--amber);background:#e6b8790b"' : ''}>${icon(entry.complete ? 'check' : 'dumbbell')}</span><span class="history-info"><strong>${escapeHTML(entry.dayName)}</strong><small>${new Date(entry.endedAt).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})} / ${doneSets(entry.exercises)} sets / ${entry.complete ? 'Completed' : 'Partial workout'}</small></span><span class="history-time">${clock(entry.duration*1000)}</span>${icon('chevron')}</button>`).join('') : `<div class="empty-state">${icon('spark')}<h3>Your first set starts the story.</h3><p>No pressure. Just you, your equipment, and your next rep.</p><button class="secondary-button" data-action="navigate" data-view="today">Go to your workout ${icon('arrow','small-icon')}</button></div>`}</section>`;
+    }
+    function render() {
+      document.querySelectorAll('details[data-cues]').forEach(el => cueState.set(el.dataset.cues,el.open));
+      app.classList.toggle('quiet-render',app.dataset.view === view && app.dataset.day === String(selectedDay));
+      app.dataset.view = view;
+      app.dataset.day = String(selectedDay);
+      app.innerHTML = view === 'today' ? renderToday() : view === 'split' ? renderSplit() : renderProgress();
+      document.querySelectorAll('.nav-button').forEach(button => {const active = button.dataset.view === view;button.classList.toggle('active',active);if(active) button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');});
+      renderHUD();
+      if(activeSetFocus){document.getElementById(activeSetFocus)?.focus({preventScroll:true});activeSetFocus = null;}
+    }
+    function syncLoggedStatus(index) {
+      const session = state.session;
+      if(!session) return;
+      const ex = session.exercises[index], card = document.getElementById(`exercise-${index}`);
+      if(card && ex){
+        const complete = ex.logs.every(log => log.done);
+        card.classList.toggle('is-complete',complete);
+        card.querySelector('.exercise-number').innerHTML = complete ? icon('check','small-icon') : String(index+1).padStart(2,'0');
+        card.querySelector('.swap-button').disabled = ex.logs.some(log => log.done);
+        ex.logs.forEach((log,set) => {
+          const cell = document.getElementById(`rep-${index}-${set}`)?.closest('.set-cell');
+          if(!cell) return;
+          cell.classList.toggle('checked',log.done);
+          const button = cell.querySelector('.set-toggle');
+          button.setAttribute('aria-checked',String(log.done));
+          button.setAttribute('aria-label',`${log.done ? 'Uncheck' : 'Complete'} set ${set+1} of ${byId[ex.id].name}`);
+          button.querySelector('.set-box').innerHTML = log.done ? icon('check') : '';
+        });
+      }
+      const done = doneSets(session.exercises), total = totalSets(session.exercises);
+      const label = document.querySelector('.start-button .button-copy span');
+      if(label) label.textContent = done === total ? 'All Sets Done. Finish Strong.' : `Finish Workout (${done}/${total} sets)`;
+      const hudProgress = document.querySelector('.hud-progress');
+      if(hudProgress) hudProgress.innerHTML = `<strong>${done}</strong> / ${total} sets`;
+    }
+    function renderHUD() {
+      const hud = document.getElementById('session-hud'), session = state.session;
+      hud.hidden = !session;
+      document.body.classList.toggle('in-session',!!session);
+      document.body.classList.toggle('session-paused',!!session?.paused);
+      if(!session){hud.innerHTML = '';return;}
+      hud.innerHTML = `<div class="hud-inner"><div class="hud-session"><div class="timer-ring"><svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-base" cx="20" cy="20" r="17"/><circle class="ring-progress" id="session-ring" cx="20" cy="20" r="17" stroke-dasharray="106.814"/></svg>${icon('timer')}</div><div><div class="hud-label">${session.paused ? 'SESSION PAUSED' : 'YOUR 30 MINUTES'}</div><div id="session-time" class="hud-time" role="timer" aria-label="Session time remaining" aria-live="off">${clock(sessionRemaining())}</div></div></div><div class="hud-progress"><strong>${doneSets(session.exercises)}</strong> / ${totalSets(session.exercises)} sets</div><div class="hud-rest"><div class="rest-display"><div class="hud-label">REST TIMER</div><div class="rest-time" id="rest-time" role="timer" aria-live="off">Ready</div></div><div class="rest-quick"><button data-action="rest" data-seconds="45" aria-label="Start 45 second rest">45s</button><button data-action="rest" data-seconds="60" aria-label="Start 60 second rest">60s</button></div><button class="icon-button rest-skip" data-action="skip-rest" aria-label="Skip rest" style="width:33px;color:var(--cyan)">${icon('chevron')}</button></div><div class="hud-end"><button class="icon-button" data-action="pause" aria-label="${session.paused ? 'Resume workout' : 'Pause workout'}">${icon(session.paused ? 'play' : 'pause')}</button><button class="hud-finish" data-action="finish-prompt">Finish</button></div></div><div class="rest-progress"><span id="rest-progress"></span></div>`;
+      updateTimerDisplay();
+    }
+    function updateTimerDisplay() {
+      if(!state.session) return;
+      const session = state.session, remaining = sessionRemaining();
+      const timer = document.getElementById('session-time');
+      if(timer) timer.textContent = clock(remaining);
+      const ring = document.getElementById('session-ring');
+      if(ring) ring.style.strokeDashoffset = String(106.814*(1-remaining/1800000));
+      const rest = session.paused ? session.restRemaining : Math.max(0,(session.restEndsAt || 0)-Date.now());
+      const restDisplay = document.getElementById('rest-time');
+      if(restDisplay){restDisplay.textContent = rest > 0 ? clock(rest) : 'Ready';restDisplay.style.fontSize = rest > 0 ? '' : '15px';}
+      const restProgress = document.getElementById('rest-progress');
+      if(restProgress) restProgress.style.transform = `scaleX(${Math.min(1,rest/(session.restTotal*1000 || 45000))})`;
+    }
+    function toast(message) {
+      clearTimeout(toastTimeout);const el = document.getElementById('toast');el.innerHTML = `${icon('check')}<span>${escapeHTML(message)}</span>`;el.classList.add('show');toastTimeout = setTimeout(() => el.classList.remove('show'),4200);
+    }
+    function showSheet(title,content,context = {},eyebrow = 'ANATOFIT 30') {
+      if(!dialog.open) sheetOpener = document.activeElement;
+      sheetState = context;
+      document.getElementById('sheet-title').textContent = title;
+      document.getElementById('sheet-eyebrow').textContent = eyebrow;
+      document.getElementById('sheet-content').innerHTML = content;
+      document.getElementById('sheet-content').scrollTop = 0;
+      if(!dialog.open) dialog.showModal();
+      document.body.style.overflow = 'hidden';
+    }
+    function closeSheet() {if(dialog.open) dialog.close();}
+    dialog.addEventListener('close',() => {document.body.style.overflow = '';sheetState = null;if(sheetOpener?.isConnected) sheetOpener.focus({preventScroll:true});});
+    dialog.addEventListener('click',event => {if(event.target !== dialog) return;const rect = dialog.getBoundingClientRect();if(event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) closeSheet();});
+    function navigate(next) {if(!['today','split','progress'].includes(next)) return;closeSheet();view = next;render();app.classList.remove('view-enter');void app.offsetWidth;app.classList.add('view-enter');window.scrollTo({top:0,behavior:'instant'});}
+    function initAudio() {
+      if(!state.sound) return;
+      try {const Audio = window.AudioContext || window.webkitAudioContext;if(!Audio) return;if(!audioContext) audioContext = new Audio();if(audioContext.state === 'suspended') audioContext.resume().catch(() => {});} catch(error) { /* Audio is optional; timers remain fully usable. */ }
+    }
+    function chime() {
+      if(state.vibration && navigator.vibrate) {try{navigator.vibrate([80,70,80]);}catch(error){}}
+      if(!state.sound || !audioContext || audioContext.state !== 'running') return;
+      try {[660,880].forEach((frequency,index) => {const oscillator = audioContext.createOscillator();const gain = audioContext.createGain();const time = audioContext.currentTime+index*.17;oscillator.type = 'sine';oscillator.frequency.value = frequency;gain.gain.setValueAtTime(.001,time);gain.gain.exponentialRampToValueAtTime(.12,time+.02);gain.gain.exponentialRampToValueAtTime(.001,time+.32);oscillator.connect(gain);gain.connect(audioContext.destination);oscillator.start(time);oscillator.stop(time+.34);});} catch(error) {}
+    }
+    function startWorkout(force = false, moveToExercises = false) {
+      if(state.session){navigate('today');selectedDay = state.days.findIndex(day => day.id === state.session.dayId);render();return true;}
+      const day = getDay(), ids = day.exerciseIds;
+      if(!ids.length){toast('Add a muscle group in Your Split first.');return false;}
+      const unavailable = ids.findIndex(id => !hasEquipment(byId[id]));
+      if(unavailable !== -1){openSwap(unavailable);toast('Match your available equipment before starting.');return false;}
+      if(estimate(ids) > 30 && !force){showSheet('A little over the time budget.',`<p class="sheet-description">This plan is estimated at ${estimate(ids)} minutes. The timer still stops at 30 minutes, so you may not finish every set. Trim the plan, or train what fits without rushing.</p><div class="confirm-actions"><button class="secondary-button" data-action="navigate" data-view="split">Edit the split</button><button class="primary-button" data-action="start-anyway">Start with 30-min cap</button></div>`,{kind:'time-warning'});return false;}
+      initAudio();
+      const now = Date.now();
+      state.session = {id:`session-${now}-${Math.random().toString(36).slice(2,7)}`,dayId:day.id,dayName:day.name,startedAt:now,endsAt:now+1800000,remaining:1800000,paused:false,restEndsAt:null,restRemaining:0,restTotal:45,exercises:ids.map(id => ({id,logs:Array.from({length:byId[id].sets},() => ({done:false,reps:byId[id].target}))}))};
+      saveState();closeSheet();render();toast('You are on. Take 2 minutes to warm up, then begin.');
+      if(moveToExercises) setTimeout(() => document.querySelector('.exercise-section')?.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}),80);
+      return true;
+    }
+    function startRest(seconds) {if(!state.session) return;if(!state.session.paused && sessionRemaining() <= 0){finishWorkout(true);return;}if(state.session.paused){toast('Resume your workout to start a rest timer.');return;}initAudio();state.session.restEndsAt = Date.now()+seconds*1000;state.session.restTotal = seconds;state.session.restRemaining = 0;saveState();updateTimerDisplay();}
+    function togglePause() {
+      const session = state.session;if(!session) return;
+      if(!session.paused && sessionRemaining() <= 0){finishWorkout(true);return;}
+      if(session.paused){session.endsAt = Date.now()+session.remaining;session.restEndsAt = session.restRemaining > 0 ? Date.now()+session.restRemaining : null;session.restRemaining = 0;session.paused = false;initAudio();toast('Back to it. Your timers are running.');}
+      else {session.remaining = sessionRemaining();session.restRemaining = Math.max(0,(session.restEndsAt || 0)-Date.now());session.restEndsAt = null;session.paused = true;toast('Workout paused. Take the time you need.');}
+      saveState();renderHUD();
+    }
+    function checkSet(index,set) {
+      if(!state.session && !startWorkout()) return;
+      if(!state.session.paused && sessionRemaining() <= 0){finishWorkout(true);return;}
+      if(state.session.paused){toast('Resume your workout before logging a set.');return;}
+      const exercise = state.session.exercises[index];if(!exercise || !exercise.logs[set]) return;
+      const log = exercise.logs[set];
+      if(!log.done && (!Number.isFinite(log.reps) || log.reps < 1)){toast('Enter the reps or seconds you completed first.');document.getElementById(`rep-${index}-${set}`)?.focus();return;}
+      log.done = !log.done;
+      if(log.done) startRest(byId[exercise.id].restSeconds);
+      if(!state.session) return;
+      saveState();activeSetFocus = `set-${index}-${set}`;render();
+      if(doneSets(state.session.exercises) === totalSets(state.session.exercises)){chime();toast('Every set logged. Finish your workout when you are ready.');}
+    }
+    function finishPrompt() {
+      if(!state.session) return;
+      const session = state.session, count = doneSets(session.exercises), total = totalSets(session.exercises);
+      showSheet(count === total ? 'That is a strong finish.' : 'Ready to call it a session?',`<p class="sheet-description">${count === total ? 'Every planned set, in the bank. Save your workout and give yourself a little credit.' : count ? 'Your completed sets will be saved. An unfinished session counts toward anatomy coverage, but not the completed-workout goal.' : 'No sets are logged yet. You can keep going or end this session without adding an empty workout to your history.'}</p><div class="finish-summary"><div><strong>${count}<span style="font-size:15px;color:var(--muted)">/${total}</span></strong><small>SETS LOGGED</small></div><div><strong>${clock(1800000-sessionRemaining())}</strong><small>ACTIVE TIME</small></div></div><div class="confirm-actions"><button class="secondary-button" data-action="close-sheet">Keep going</button><button class="primary-button" data-action="finish">${count ? 'Save & finish' : 'End session'}</button></div>${count ? '<div class="sheet-bottom-link"><button class="text-button danger-button" data-action="discard-prompt">Discard this workout</button></div>' : ''}`,{kind:'finish'});
+    }
+    function finishWorkout(timedOut = false) {
+      if(!state.session) return;
+      const session = state.session, count = doneSets(session.exercises), total = totalSets(session.exercises);
+      const entry = {id:session.id,dayId:session.dayId,dayName:session.dayName,startedAt:session.startedAt,endedAt:timedOut ? session.endsAt : Date.now(),duration:Math.min(1800,Math.max(0,Math.round((1800000-sessionRemaining())/1000))),complete:count === total && total > 0,exercises:session.exercises};
+      state.session = null;
+      if(count > 0) state.history.push(entry);
+      saveState();render();
+      if(timedOut) chime();
+      const heads = trainedHeads([entry]);
+      showSheet(timedOut ? 'Your 30 minutes are up.' : 'A little stronger than before.',`<div class="success-mark">${icon(count ? 'check' : 'leaf')}</div><div class="completion-copy"><h3>${count === total && count ? 'You showed up. You did it.' : count ? 'Progress, not perfection.' : 'There is always a next rep.'}</h3><p>${timedOut ? 'Time to cool down. No need to squeeze in another set.' : count ? 'Your work is saved on this device. Recover well.' : 'No empty workout was added. Come back when you are ready.'}</p></div><div class="finish-summary"><div><strong>${count}</strong><small>SETS LOGGED</small></div><div><strong>${clock(entry.duration*1000)}</strong><small>ACTIVE TIME</small></div><div><strong>${heads.size}</strong><small>REGIONS TRAINED</small></div></div><p class="sheet-description" style="text-align:center;margin-bottom:17px">${count ? 'Drink some water, take a short walk, and give these muscles time to recover.' : 'Your plan will be waiting, exactly where you left it.'}</p><button class="primary-button w-full" data-action="navigate" data-view="progress">See your progress ${icon('arrow')}</button><div class="sheet-bottom-link"><button class="text-button" data-action="close-sheet">Back to your workout</button></div>`,{kind:'complete'});
+    }
+    function tick() {
+      const session = state.session;if(!session) return;
+      if(!session.paused && sessionRemaining() <= 0){finishWorkout(true);return;}
+      if(!session.paused && session.restEndsAt && Date.now() >= session.restEndsAt){session.restEndsAt = null;saveState();chime();toast('Rest complete. Your next set is ready.');}
+      updateTimerDisplay();
+    }
+    function openSwap(index) {
+      const ids = getIds(), current = byId[ids[index]];if(!current) return;
+      if(state.session?.exercises[index]?.logs.some(log => log.done)){toast('Keep your logged sets: a started exercise cannot be swapped.');return;}
+      const alternatives = availableAlternatives(current,ids);
+      showSheet('New move. Same muscle.',`<p class="sheet-description">Swap <strong style="color:var(--text);font-weight:550">${escapeHTML(current.name)}</strong> without changing its primary focus. Only your available equipment is shown.</p><div class="muscle-tag" style="margin:0 0 19px;font-size:11px">${icon('body','small-icon')}${escapeHTML(current.muscleHead)}</div><div class="swap-options">${alternatives.map(ex => `<button class="swap-option" data-action="choose-swap" data-index="${index}" data-id="${ex.id}"><span class="swap-option-top"><strong>${escapeHTML(ex.name)}</strong>${icon('arrow')}</span><small>${prettyEquipment(ex.equipment)} / ${ex.sets} sets / ${escapeHTML(ex.reps)}</small><span class="muscle-tag"><i class="dot"></i>Same primary muscle head</span><ul class="swap-cues">${ex.cues.map(cue => `<li>${escapeHTML(cue)}</li>`).join('')}</ul></button>`).join('') || '<div class="empty-state"><h3>No matching move with this kit.</h3><p>Enable a dumbbell or pull-up bar below, or change this day in Your Split. We will not substitute a different primary target.</p></div>'}</div><p style="font-size:10px;line-height:1.7;color:var(--dim);margin-top:15px">Same region, different stimulus. Assistance, difficulty, and estimated time can change after a swap.</p><div class="sheet-bottom-link"><button class="text-button" data-action="settings">${icon('settings','small-icon')}Change available equipment</button></div>`,{kind:'swap',index},'EQUIPMENT-MATCHED ALTERNATIVES');
+    }
+    function chooseSwap(index,id) {
+      const ex = byId[id], old = byId[getIds()[index]];
+      if(!ex || !old || ex.muscleHead !== old.muscleHead || !hasEquipment(ex)) return;
+      if(state.session && state.session.exercises[index].logs.some(log => log.done)) return;
+      getDay().exerciseIds[index] = id;
+      if(state.session) state.session.exercises[index] = {id,logs:Array.from({length:ex.sets},() => ({done:false,reps:ex.target}))};
+      saveState();closeSheet();render();toast(`Swapped to ${ex.name}. Same primary focus.`);
+    }
+    function settingsSheet() {
+      showSheet('Keep your setup simple.',`<p class="sheet-description">One of each. No matching pairs required. Switch off anything you do not have today.</p>${EQUIPMENT.map(eq => `<label class="setting-row">${icon(equipmentIcon(eq))}<span class="setting-copy"><strong>${prettyEquipment(eq)}</strong><small>${eq === DB5 ? 'One dumbbell / isolation & control' : eq === DB10 ? 'One dumbbell / unilateral & goblet work' : eq === BAR ? 'A secure, properly installed bar' : 'Always with you. Always available.'}</small></span>${eq === BODY ? '<span class="badge badge-green">Always on</span>' : `<span class="switch"><input type="checkbox" data-equipment="${eq}" ${state.equipment[eq] ? 'checked' : ''} aria-label="${prettyEquipment(eq)} available"><span class="switch-visual"></span></span>`}</label>`).join('')}<div class="settings-subhead">Your session</div>${[['sound','sound','Rest-end chime','A soft two-tone cue when rest is over.'],['vibration','phone','Rest-end vibration','A gentle tap, on supported devices.']].map(([key,symbol,title,desc]) => `<label class="setting-row">${icon(symbol)}<span class="setting-copy"><strong>${title}</strong><small>${desc}</small></span><span class="switch"><input type="checkbox" data-setting="${key}" ${state[key] ? 'checked' : ''}><span class="switch-visual"></span></span></label>`).join('')}<div class="settings-subhead">Your data, your device</div><div class="data-actions"><button class="secondary-button" data-action="export">${icon('download','small-icon')}Export backup</button><button class="secondary-button" data-action="import">${icon('upload','small-icon')}Import backup</button></div><div class="privacy-note">${icon('shield')}<span>No account. No tracking. Your plan, reps, and history are stored in this browser using localStorage. Clearing browser data removes them, so keep a backup. Save this HTML file to use the app offline; all app styling and illustrations are embedded.</span></div><div class="sheet-bottom-link"><button class="text-button" data-action="science">The science, the timing &amp; the safety</button></div>`,{kind:'settings'},'YOUR EQUIPMENT & PREFERENCES');
+    }
+    function groupSheet(index) {
+      const day = state.days[index];if(!day || state.session) return;
+      const selected = new Set(day.exerciseIds.map(id => byId[id].muscleGroup));
+      showSheet(`Build ${day.name}.`,`<p class="sheet-description" style="margin-bottom:0">Tap a group to add or remove its movements. Existing groups keep their exercises; new groups use the simplest equipment-matched options.</p><div class="sheet-estimate"><span>${day.exerciseIds.length} exercises / warm-up + rests included</span><span class="badge ${estimate(day.exerciseIds) > 30 ? 'badge-red' : 'badge-green'}">${estimate(day.exerciseIds)} min${estimate(day.exerciseIds) > 30 ? ' / over budget' : ''}</span></div><div class="group-picker">${GROUPS.map(group => `<button class="group-option ${selected.has(group) ? 'selected' : ''}" aria-pressed="${selected.has(group)}" data-action="toggle-group" data-index="${index}" data-group="${escapeHTML(group)}">${icon(group === 'Core' ? 'body' : 'dumbbell')}<span><strong>${escapeHTML(group)}</strong><small>${Object.values(HEADS).filter(data => data.group === group).map(data => data.short).join(' / ')}</small></span><span class="set-box">${selected.has(group) ? icon('check') : ''}</span></button>`).join('')}</div><button class="primary-button w-full" style="margin-top:20px" data-action="close-sheet">Save this day ${icon('check','small-icon')}</button>`,{kind:'groups',index},'MAKE ROOM FOR WHAT MATTERS');
+    }
+    function removeGroup(index,group) {if(state.session) return;const day = state.days[index];day.exerciseIds = day.exerciseIds.filter(id => byId[id].muscleGroup !== group);saveState();render();}
+    function toggleGroup(index,group) {
+      if(state.session) return;const day = state.days[index];
+      if(day.exerciseIds.some(id => byId[id].muscleGroup === group)){removeGroup(index,group);groupSheet(index);return;}
+      const heads = Object.keys(HEADS).filter(head => HEADS[head].group === group);
+      const added = [], notAvailable = [];
+      heads.forEach(head => {if(coverage(added).has(head)) return;const ex = library.find(item => item.head === head && hasEquipment(item) && !day.exerciseIds.includes(item.id));if(ex) added.push(ex.id);else notAvailable.push(HEADS[head].short);});
+      day.exerciseIds.push(...added);saveState();render();groupSheet(index);
+      if(notAvailable.length) toast(`No equipment-matched option for ${notAvailable.join(', ')}. Enable equipment in settings.`);
+    }
+    function inspectHead(head) {
+      if(!HEADS[head]) return;
+      const entries = weekHistory();
+      const matches = entries.flatMap(entry => entry.exercises.filter(ex => {const exercise = byId[ex.id];return (exercise.head === head || exercise.secondaryHeads.includes(head)) && ex.logs.some(log => log.done);}).map(ex => ({entry,ex})));
+      const suggested = library.filter(ex => ex.head === head && hasEquipment(ex)).slice(0,3);
+      showSheet(HEADS[head].name,`<p class="sheet-description">${matches.length ? 'This region took part in the following logged exercises this week.' : 'No logged sets for this region in the selected week yet. Your next session is another opportunity.'}</p>${matches.map(({entry,ex}) => `<div class="history-detail-exercise"><strong>${escapeHTML(byId[ex.id].name)}</strong><p>${new Date(entry.endedAt).toLocaleDateString('en-US',{month:'short',day:'numeric'})} / ${ex.logs.filter(log => log.done).length} sets / ${byId[ex.id].head === head ? 'Primary emphasis' : 'Assisting work'}</p></div>`).join('')}<div class="settings-subhead">Moves that work this region</div>${suggested.map(ex => `<div class="history-detail-exercise"><strong>${escapeHTML(ex.name)}</strong><p>${prettyEquipment(ex.equipment)} / ${ex.sets} sets / ${escapeHTML(ex.reps)}</p></div>`).join('') || '<p class="sheet-description">Enable more equipment to see matching exercises.</p>'}<p class="privacy-note">Muscle heads work together. These labels describe emphasis, not isolation or equal stimulus. Upper and lower abs are regions of the same rectus abdominis muscle.</p><button class="secondary-button w-full" style="margin-top:20px" data-action="navigate" data-view="split">Include it in your split ${icon('arrow','small-icon')}</button>`,{kind:'head',head},'A CLOSER LOOK AT YOUR ANATOMY');
+    }
+    function historySheet(id) {
+      const entry = state.history.find(item => item.id === id);if(!entry) return;
+      showSheet(entry.dayName,`<p class="sheet-description">${new Date(entry.endedAt).toLocaleString('en-US',{weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})} / ${entry.complete ? 'Completed workout' : 'Partial workout'}</p><div class="finish-summary"><div><strong>${doneSets(entry.exercises)}</strong><small>SETS LOGGED</small></div><div><strong>${clock(entry.duration*1000)}</strong><small>ACTIVE TIME</small></div></div>${entry.exercises.map(ex => `<div class="history-detail-exercise"><strong>${escapeHTML(byId[ex.id].name)}</strong><p>${ex.logs.map((log,i) => `Set ${i+1}: ${log.done ? `${log.reps} ${byId[ex.id].unit === 'seconds' ? 'sec' : 'reps'}` : 'not logged'}`).join(' / ')}</p><p style="font-size:9px">${escapeHTML(byId[ex.id].muscleHead)}${/\/ (arm|leg|side|hand)/.test(byId[ex.id].reps) ? ' / values are per side' : ''}</p></div>`).join('')}`,{kind:'history',id},'YOUR WORK, SAVED');
+    }
+    function scienceSheet() {
+      showSheet('Simple. Not random.',`<div class="info-block"><p>AnatoFit 30 is a practical starting plan for generally healthy adults, not medical advice or a claim that one routine is optimal for everyone.</p><h3>Progress without buying more weights</h3><p>Work through a comfortable full range with roughly 1-2 good reps left. When you can complete the upper end of a range cleanly, add 1-2 reps, a controlled pause, or a slower lowering phase. Keep technique and effort consistent. The next-session nudge uses your best previously logged set, not a guarantee that you are ready for more.</p><h3>The timing, honestly</h3><p>The original 3-day plan is budgeted at 26-27 minutes: a 2-minute warm-up, estimated work for both sides, and 45-60 seconds of rest after each set except the last. Use rests to change exercises. These are estimates, not a guarantee of your pace. The live session stops at 30 minutes of active timer time; pausing also pauses the cap. Never rush form to beat it.</p><h3>A 2-minute warm-up</h3><p>Spend 30 seconds each on easy marching, arm circles, bodyweight squats, and gentle hip hinges. For pull-ups, start with a few easy shoulder-blade movements. Take more warm-up time if you need it and reduce the working sets to fit.</p><h3>Anatomy is not an isolation switch</h3><p>Grip, joint angle, and movement can change emphasis, but evidence does not support precisely isolating every named head. Upper/lower lats and abs are regional labels; both biceps heads work together. The map tracks 22 useful regions, not literally every muscle. One set marks exposure, not adequate weekly volume or equal activation.</p><h3>A foundation, not the final word</h3><p>Resistance training, consistent practice, and progressive effort support strength and muscle growth. General guidance recommends training all major muscle groups on at least 2 days per week; the requested 3-day hybrid emphasizes different regions on different days and is a time-efficient starting point, not a promise to meet optimal frequency or volume. More training can be added gradually when recovery and time allow.</p><p>Reference: <a href="https://exrx.net/WeightTraining/Guidelines" target="_blank" rel="noopener noreferrer">ACSM-based resistance training guidelines via ExRx</a>. The general guidance supports controlled technique, multi-joint movements, and gradual progression; it does not validate every regional label in this app.</p><h3>Train in a safe space</h3><p>Check the pull-up bar and its load rating before hanging. Use the single 5 kg or 10 kg dumbbell specified; no pair or bench is required. Decline push-ups and Bulgarian split squats use a solid wall for low foot support. If that feels unstable, choose the floor-based swap instead. Avoid unstable supports and never jump to a bar you cannot reach or land from safely.</p><p>Stop for sharp pain, dizziness, chest pain, or unusual breathlessness. Use a lighter or bodyweight alternative if the fixed weight is too heavy. Seek individualized professional guidance for injuries, health conditions, or unfamiliar movements.</p></div>`,{kind:'science'},'THE WHY BEHIND YOUR WORKOUT');
+    }
+    function exportData() {
+      const blob = new Blob([JSON.stringify({...state,session:null},null,2)],{type:'application/json'});
+      const url = URL.createObjectURL(blob), anchor = document.createElement('a');anchor.href = url;anchor.download = `anatofit30-backup-${dateKey(Date.now())}.json`;document.body.appendChild(anchor);anchor.click();anchor.remove();setTimeout(() => URL.revokeObjectURL(url),3000);toast('Backup exported. Keep it somewhere safe.');
+    }
+    let pendingImport = null;
+    document.getElementById('import-file').addEventListener('change',async event => {
+      const file = event.target.files[0];event.target.value = '';if(!file) return;
+      if(state.session){toast('Finish the current session before importing a backup.');return;}
+      try {if(file.size > 8000000) throw new Error('This backup is too large (maximum 8 MB).');pendingImport = normalizeState(JSON.parse(await file.text()),true);showSheet('Restore your backup?',`<p class="sheet-description">This backup contains ${pendingImport.history.length} saved sessions and a ${pendingImport.frequency}-day split. Restoring replaces the current plan and history on this device. Export your current data first if you want to keep both.</p><div class="confirm-actions"><button class="secondary-button" data-action="export">Export current data</button><button class="primary-button" data-action="confirm-import">Restore backup</button></div>`,{kind:'import'});} catch(error) {pendingImport = null;toast(error.message || 'That file is not a valid AnatoFit backup.');}
+    });
+    document.addEventListener('click',event => {
+      const button = event.target.closest('[data-action]');if(!button || button.disabled) return;
+      const action = button.dataset.action, index = Number(button.dataset.index);
+      switch(action) {
+        case 'navigate': navigate(button.dataset.view);break;
+        case 'select-day': if(!state.session){selectedDay=index;render();}break;
+        case 'settings': settingsSheet();break;
+        case 'close-sheet': closeSheet();break;
+        case 'coverage': showSheet('A little work. Every angle.',coverageMarkup(getIds()),{kind:'coverage'},'YOUR MUSCLE HEAD COVERAGE');break;
+        case 'focus-exercise': {const i=getIds().findIndex(id => byId[id].head===button.dataset.head);closeSheet();if(view!=='today') navigate('today');setTimeout(() => {const el=document.getElementById(`exercise-${i}`);el?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});if(el){el.style.borderColor='var(--amber)';setTimeout(() => el.style.borderColor='',1500);}},80);break;}
+        case 'start': startWorkout(false,true);break;
+        case 'start-anyway': startWorkout(true,true);break;
+        case 'check-set': checkSet(index,Number(button.dataset.set));break;
+        case 'rest': startRest(Number(button.dataset.seconds));break;
+        case 'skip-rest': if(state.session){state.session.restEndsAt=null;state.session.restRemaining=0;saveState();updateTimerDisplay();toast('Rest skipped. Go when you feel ready.');}break;
+        case 'pause': togglePause();break;
+        case 'finish-prompt': finishPrompt();break;
+        case 'finish': finishWorkout();break;
+        case 'discard-prompt': showSheet('Leave this workout behind?',`<p class="sheet-description">This removes only the active session and its logged sets. Your saved history and split will stay untouched.</p><div class="confirm-actions"><button class="secondary-button" data-action="finish-prompt">Keep my workout</button><button class="secondary-button danger-button" data-action="discard">Discard session</button></div>`,{kind:'discard'});break;
+        case 'discard': state.session=null;saveState();closeSheet();render();toast('Session discarded. Your next start is a fresh one.');break;
+        case 'swap': openSwap(index);break;
+        case 'choose-swap': chooseSwap(index,button.dataset.id);break;
+        case 'frequency': if(!state.session && Number(button.dataset.number)!==state.frequency) showSheet('Make a new rhythm.',`<p class="sheet-description">Switch to ${button.dataset.number} days per week? This replaces the current day names and exercise selections with a balanced ${button.dataset.number}-day template. Your saved sessions stay yours.</p><div class="confirm-actions"><button class="secondary-button" data-action="close-sheet">Keep my split</button><button class="primary-button" data-action="confirm-frequency" data-number="${button.dataset.number}">Use ${button.dataset.number}-day split</button></div>`,{kind:'frequency'});break;
+        case 'confirm-frequency': if(!state.session){state.frequency=Number(button.dataset.number);state.days=makeSplit(state.frequency);selectedDay=selectScheduledDay();saveState();closeSheet();render();toast('Your new split is saved. Find your rhythm.');}break;
+        case 'add-group': groupSheet(index);break;
+        case 'remove-group': removeGroup(index,button.dataset.group);toast('Group removed. Your plan coverage has been updated.');break;
+        case 'toggle-group': toggleGroup(index,button.dataset.group);break;
+        case 'reset-split': if(!state.session) showSheet('Back to the essentials?',`<p class="sheet-description">Restore the original 3-day hybrid, including day names and Monday / Wednesday / Friday scheduling? Saved workout history will not change.</p><div class="confirm-actions"><button class="secondary-button" data-action="close-sheet">Keep my plan</button><button class="primary-button" data-action="confirm-frequency" data-number="3">Restore original split</button></div>`,{kind:'reset'});break;
+        case 'week': weekOffset=Math.min(0,weekOffset+Number(button.dataset.direction));render();break;
+        case 'anatomy-mode': anatomyMode=button.dataset.mode;render();break;
+        case 'inspect-head': inspectHead(button.dataset.head);break;
+        case 'history': historySheet(button.dataset.id);break;
+        case 'science': scienceSheet();break;
+        case 'export': exportData();break;
+        case 'import': if(state.session) toast('Finish the current session before importing a backup.');else document.getElementById('import-file').click();break;
+        case 'confirm-import': if(pendingImport && !state.session){state=pendingImport;pendingImport=null;selectedDay=selectScheduledDay();weekOffset=0;saveState();closeSheet();render();toast('Your backup is restored. Welcome back.');}break;
+      }
+    });
+    document.addEventListener('input',event => {
+      const input=event.target;
+      if(input.matches('[data-rep-index]') && state.session){const ex=state.session.exercises[Number(input.dataset.repIndex)],log=ex?.logs[Number(input.dataset.repSet)];if(!log) return;const value=input.value===''?0:Number(input.value);log.reps=Number.isFinite(value)?Math.min(999,Math.max(0,Math.round(value))):0;saveState();}
+      if(input.matches('[data-day-name]') && !state.session){const day=state.days[Number(input.dataset.dayName)];if(day){day.name=input.value.slice(0,55);saveState();}}
+    });
+    document.addEventListener('change',event => {
+      const input=event.target;
+      if(input.matches('[data-rep-index]') && state.session){const index=Number(input.dataset.repIndex),ex=state.session.exercises[index],log=ex?.logs[Number(input.dataset.repSet)];if(log){input.value=log.reps;if(log.reps===0) log.done=false;saveState();syncLoggedStatus(index);}}
+      if(input.matches('[data-day-name]') && !state.session){const i=Number(input.dataset.dayName);if(!state.days[i].name.trim()){state.days[i].name=`Training day ${i+1}`;input.value=state.days[i].name;}saveState();}
+      if(input.matches('[data-weekday]') && !state.session){const i=Number(input.dataset.weekday),day=Number(input.value);const other=state.days.findIndex((entry,n) => n!==i && entry.weekday===day);if(other!==-1){state.days[other].weekday=state.days[i].weekday;toast('Training days exchanged to keep one session per day.');}state.days[i].weekday=day;saveState();render();}
+      if(input.matches('[data-equipment]')){state.equipment[input.dataset.equipment]=input.checked;saveState();render();if(!input.checked && state.session) toast('Kit updated. Your live session is kept; swap unstarted moves as needed.');}
+      if(input.matches('[data-setting]')){state[input.dataset.setting]=input.checked;saveState();if(input.dataset.setting==='sound' && input.checked){initAudio();setTimeout(chime,80);}}
+    });
+    document.addEventListener('keydown',event => {
+      const tab=event.target.closest('.day-tab');if(!tab || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key) || state.session) return;
+      event.preventDefault();selectedDay=event.key==='Home'?0:event.key==='End'?state.days.length-1:(selectedDay+(event.key==='ArrowRight'?1:-1)+state.days.length)%state.days.length;render();document.getElementById(`day-tab-${selectedDay}`)?.focus();
+    });
+    document.addEventListener('visibilitychange',() => {if(document.visibilityState==='visible') tick();});
+    // These checks also run on a plain file:// opening, without a build step or test dependency.
+    function validateData() {
+      const errors=[];
+      if(new Set(library.map(ex => ex.id)).size!==library.length) errors.push('Duplicate exercise IDs');
+      library.forEach(ex => {
+        if(!ex.name || !EQUIPMENT.includes(ex.equipment) || !ex.muscleGroup || ex.muscleHead!==HEADS[ex.head]?.name || ![45,60].includes(ex.restSeconds) || ex.cues.length!==2 || ![2,3].includes(ex.sets) || !ex.reps || ex.workSeconds<=0 || ex.target<=0) errors.push(`Invalid exercise: ${ex.id}`);
+        if(library.filter(other => other.muscleHead===ex.muscleHead && other.id!==ex.id).length<3) errors.push(`Missing same-head alternatives: ${ex.id}`);
+        if(ex.secondaryHeads.some(head => !HEADS[head])) errors.push(`Invalid assisting region: ${ex.id}`);
+      });
+      DEFAULT_IDS.forEach((ids,i) => {if(estimate(ids)>28) errors.push(`Day ${i+1} exceeds 28 planned minutes`);});
+      if(coverage(DEFAULT_IDS.flat()).size!==Object.keys(HEADS).length) errors.push('Default split misses a tracked region');
+      [2,3,4,5].forEach(frequency => {
+        const days = makeSplit(frequency);
+        if(days.length!==frequency || new Set(days.map(day => day.weekday)).size!==frequency) errors.push(`Invalid ${frequency}-day schedule`);
+        if(coverage(days.flatMap(day => day.exerciseIds)).size!==Object.keys(HEADS).length) errors.push(`${frequency}-day template misses a tracked region`);
+        if(days.some(day => estimate(day.exerciseIds)>28)) errors.push(`${frequency}-day template exceeds its time budget`);
+      });
+      if(clock(1800000)!=='30:00' || clock(45000)!=='00:45' || clock(-1)!=='00:00') errors.push('Countdown formatting failed');
+      try {const roundTrip=normalizeState(JSON.parse(JSON.stringify(initialState())));if(roundTrip.days.length!==3 || roundTrip.equipment[BODY]!==true) errors.push('Storage round-trip failed');} catch(error) {errors.push('Storage validation failed');}
+      return {ok:errors.length===0,exercises:library.length,trackedRegions:Object.keys(HEADS).length,defaultMinutes:DEFAULT_IDS.map(estimate),errors};
+    }
+    window.AnatoFit30 = Object.freeze({validateData,exerciseLibrary:library.map(ex => Object.freeze({...ex,cues:[...ex.cues],secondaryHeads:[...ex.secondaryHeads]}))});
+    const validation=validateData();if(!validation.ok) console.error('AnatoFit data validation:',validation.errors);
+    document.getElementById('storage-warning').hidden=storageWorking;
+    render();tick();setInterval(tick,250);
+    if(storageMessage) setTimeout(() => toast(storageMessage),800);
+  })();
+  </script>
+</body>
+</html>
